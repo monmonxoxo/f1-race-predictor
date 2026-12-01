@@ -25,4 +25,4 @@ streamlit run app.py
 | `train.py` | evaluation and different train/test split ratios |
 | `app.py` | Streamlit interface |
 
-Educational project — predictions are for fun, not betting.
+from an F1 lover to another :)
