@@ -1,6 +1,12 @@
 # 🏎️ F1 Race Result Predictor
 
-A tiny machine-learning project that predicts a Formula 1 driver's **final finishing position** (Linear Regression) and the **probability of a podium finish** (Logistic Regression) from grid position, driver and team.
+A small machine-learning project that predicts a Formula 1 driver's **final finishing position** (Linear Regression) and the **probability of a podium finish** (Logistic Regression) from grid position, driver and team.
+
+
+### 🚀 Live Demo
+
+[**Click here to try the Formula One Race Predictor**](https://f1-race-predictor-xzxtkrjjwgpappvdevypoej.streamlit.app/)
+
 
 - **Data:** [Formula 1 World Championship](https://www.kaggle.com/datasets/rohanrao/formula-1-world-championship-1950-2020) on Kaggle (a small slice: seasons 2022–2024)
 - **Models:** scikit-learn `LinearRegression` and `LogisticRegression`
