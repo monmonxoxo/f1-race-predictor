@@ -1,0 +1,1360 @@
+year,race,driver,team,grid,final_position,podium
+2022,Bahrain Grand Prix,Charles Leclerc,Ferrari,1,1,1
+2022,Bahrain Grand Prix,Carlos Sainz,Ferrari,3,2,1
+2022,Bahrain Grand Prix,Lewis Hamilton,Mercedes,5,3,1
+2022,Bahrain Grand Prix,George Russell,Mercedes,9,4,0
+2022,Bahrain Grand Prix,Kevin Magnussen,Haas F1 Team,7,5,0
+2022,Bahrain Grand Prix,Valtteri Bottas,Alfa Romeo,6,6,0
+2022,Bahrain Grand Prix,Esteban Ocon,Alpine F1 Team,11,7,0
+2022,Bahrain Grand Prix,Yuki Tsunoda,AlphaTauri,16,8,0
+2022,Bahrain Grand Prix,Fernando Alonso,Alpine F1 Team,8,9,0
+2022,Bahrain Grand Prix,Guanyu Zhou,Alfa Romeo,15,10,0
+2022,Bahrain Grand Prix,Mick Schumacher,Haas F1 Team,12,11,0
+2022,Bahrain Grand Prix,Lance Stroll,Aston Martin,19,12,0
+2022,Bahrain Grand Prix,Alexander Albon,Williams,14,13,0
+2022,Bahrain Grand Prix,Daniel Ricciardo,McLaren,18,14,0
+2022,Bahrain Grand Prix,Lando Norris,McLaren,13,15,0
+2022,Bahrain Grand Prix,Nicholas Latifi,Williams,20,16,0
+2022,Bahrain Grand Prix,Nico Hülkenberg,Aston Martin,17,17,0
+2022,Bahrain Grand Prix,Sergio Pérez,Red Bull,4,18,0
+2022,Bahrain Grand Prix,Max Verstappen,Red Bull,2,19,0
+2022,Bahrain Grand Prix,Pierre Gasly,AlphaTauri,10,20,0
+2022,Saudi Arabian Grand Prix,Max Verstappen,Red Bull,4,1,1
+2022,Saudi Arabian Grand Prix,Charles Leclerc,Ferrari,2,2,1
+2022,Saudi Arabian Grand Prix,Carlos Sainz,Ferrari,3,3,1
+2022,Saudi Arabian Grand Prix,Sergio Pérez,Red Bull,1,4,0
+2022,Saudi Arabian Grand Prix,George Russell,Mercedes,6,5,0
+2022,Saudi Arabian Grand Prix,Esteban Ocon,Alpine F1 Team,5,6,0
+2022,Saudi Arabian Grand Prix,Lando Norris,McLaren,11,7,0
+2022,Saudi Arabian Grand Prix,Pierre Gasly,AlphaTauri,9,8,0
+2022,Saudi Arabian Grand Prix,Kevin Magnussen,Haas F1 Team,10,9,0
+2022,Saudi Arabian Grand Prix,Lewis Hamilton,Mercedes,15,10,0
+2022,Saudi Arabian Grand Prix,Guanyu Zhou,Alfa Romeo,12,11,0
+2022,Saudi Arabian Grand Prix,Nico Hülkenberg,Aston Martin,17,12,0
+2022,Saudi Arabian Grand Prix,Lance Stroll,Aston Martin,13,13,0
+2022,Saudi Arabian Grand Prix,Alexander Albon,Williams,16,14,0
+2022,Saudi Arabian Grand Prix,Valtteri Bottas,Alfa Romeo,8,15,0
+2022,Saudi Arabian Grand Prix,Fernando Alonso,Alpine F1 Team,7,16,0
+2022,Saudi Arabian Grand Prix,Daniel Ricciardo,McLaren,14,17,0
+2022,Saudi Arabian Grand Prix,Nicholas Latifi,Williams,18,18,0
+2022,Saudi Arabian Grand Prix,Yuki Tsunoda,AlphaTauri,19,19,0
+2022,Saudi Arabian Grand Prix,Mick Schumacher,Haas F1 Team,20,20,0
+2022,Australian Grand Prix,Charles Leclerc,Ferrari,1,1,1
+2022,Australian Grand Prix,Sergio Pérez,Red Bull,3,2,1
+2022,Australian Grand Prix,George Russell,Mercedes,6,3,1
+2022,Australian Grand Prix,Lewis Hamilton,Mercedes,5,4,0
+2022,Australian Grand Prix,Lando Norris,McLaren,4,5,0
+2022,Australian Grand Prix,Daniel Ricciardo,McLaren,7,6,0
+2022,Australian Grand Prix,Esteban Ocon,Alpine F1 Team,8,7,0
+2022,Australian Grand Prix,Valtteri Bottas,Alfa Romeo,12,8,0
+2022,Australian Grand Prix,Pierre Gasly,AlphaTauri,11,9,0
+2022,Australian Grand Prix,Alexander Albon,Williams,20,10,0
+2022,Australian Grand Prix,Guanyu Zhou,Alfa Romeo,14,11,0
+2022,Australian Grand Prix,Lance Stroll,Aston Martin,19,12,0
+2022,Australian Grand Prix,Mick Schumacher,Haas F1 Team,15,13,0
+2022,Australian Grand Prix,Kevin Magnussen,Haas F1 Team,16,14,0
+2022,Australian Grand Prix,Yuki Tsunoda,AlphaTauri,13,15,0
+2022,Australian Grand Prix,Nicholas Latifi,Williams,18,16,0
+2022,Australian Grand Prix,Fernando Alonso,Alpine F1 Team,10,17,0
+2022,Australian Grand Prix,Max Verstappen,Red Bull,2,18,0
+2022,Australian Grand Prix,Sebastian Vettel,Aston Martin,17,19,0
+2022,Australian Grand Prix,Carlos Sainz,Ferrari,9,20,0
+2022,Emilia Romagna Grand Prix,Max Verstappen,Red Bull,1,1,1
+2022,Emilia Romagna Grand Prix,Sergio Pérez,Red Bull,3,2,1
+2022,Emilia Romagna Grand Prix,Lando Norris,McLaren,5,3,1
+2022,Emilia Romagna Grand Prix,George Russell,Mercedes,11,4,0
+2022,Emilia Romagna Grand Prix,Valtteri Bottas,Alfa Romeo,7,5,0
+2022,Emilia Romagna Grand Prix,Charles Leclerc,Ferrari,2,6,0
+2022,Emilia Romagna Grand Prix,Yuki Tsunoda,AlphaTauri,12,7,0
+2022,Emilia Romagna Grand Prix,Sebastian Vettel,Aston Martin,13,8,0
+2022,Emilia Romagna Grand Prix,Kevin Magnussen,Haas F1 Team,8,9,0
+2022,Emilia Romagna Grand Prix,Lance Stroll,Aston Martin,15,10,0
+2022,Emilia Romagna Grand Prix,Alexander Albon,Williams,18,11,0
+2022,Emilia Romagna Grand Prix,Pierre Gasly,AlphaTauri,17,12,0
+2022,Emilia Romagna Grand Prix,Lewis Hamilton,Mercedes,14,13,0
+2022,Emilia Romagna Grand Prix,Esteban Ocon,Alpine F1 Team,16,14,0
+2022,Emilia Romagna Grand Prix,Guanyu Zhou,Alfa Romeo,20,15,0
+2022,Emilia Romagna Grand Prix,Nicholas Latifi,Williams,19,16,0
+2022,Emilia Romagna Grand Prix,Mick Schumacher,Haas F1 Team,10,17,0
+2022,Emilia Romagna Grand Prix,Daniel Ricciardo,McLaren,6,18,0
+2022,Emilia Romagna Grand Prix,Fernando Alonso,Alpine F1 Team,9,19,0
+2022,Emilia Romagna Grand Prix,Carlos Sainz,Ferrari,4,20,0
+2022,Miami Grand Prix,Max Verstappen,Red Bull,3,1,1
+2022,Miami Grand Prix,Charles Leclerc,Ferrari,1,2,1
+2022,Miami Grand Prix,Carlos Sainz,Ferrari,2,3,1
+2022,Miami Grand Prix,Sergio Pérez,Red Bull,4,4,0
+2022,Miami Grand Prix,George Russell,Mercedes,12,5,0
+2022,Miami Grand Prix,Lewis Hamilton,Mercedes,6,6,0
+2022,Miami Grand Prix,Valtteri Bottas,Alfa Romeo,5,7,0
+2022,Miami Grand Prix,Esteban Ocon,Alpine F1 Team,20,8,0
+2022,Miami Grand Prix,Alexander Albon,Williams,18,9,0
+2022,Miami Grand Prix,Lance Stroll,Aston Martin,20,10,0
+2022,Miami Grand Prix,Fernando Alonso,Alpine F1 Team,11,11,0
+2022,Miami Grand Prix,Yuki Tsunoda,AlphaTauri,9,12,0
+2022,Miami Grand Prix,Daniel Ricciardo,McLaren,14,13,0
+2022,Miami Grand Prix,Nicholas Latifi,Williams,19,14,0
+2022,Miami Grand Prix,Mick Schumacher,Haas F1 Team,15,15,0
+2022,Miami Grand Prix,Kevin Magnussen,Haas F1 Team,16,16,0
+2022,Miami Grand Prix,Sebastian Vettel,Aston Martin,20,17,0
+2022,Miami Grand Prix,Pierre Gasly,AlphaTauri,7,18,0
+2022,Miami Grand Prix,Lando Norris,McLaren,8,19,0
+2022,Miami Grand Prix,Guanyu Zhou,Alfa Romeo,17,20,0
+2022,Spanish Grand Prix,Max Verstappen,Red Bull,2,1,1
+2022,Spanish Grand Prix,Sergio Pérez,Red Bull,5,2,1
+2022,Spanish Grand Prix,George Russell,Mercedes,4,3,1
+2022,Spanish Grand Prix,Carlos Sainz,Ferrari,3,4,0
+2022,Spanish Grand Prix,Lewis Hamilton,Mercedes,6,5,0
+2022,Spanish Grand Prix,Valtteri Bottas,Alfa Romeo,7,6,0
+2022,Spanish Grand Prix,Esteban Ocon,Alpine F1 Team,12,7,0
+2022,Spanish Grand Prix,Lando Norris,McLaren,11,8,0
+2022,Spanish Grand Prix,Fernando Alonso,Alpine F1 Team,20,9,0
+2022,Spanish Grand Prix,Yuki Tsunoda,AlphaTauri,13,10,0
+2022,Spanish Grand Prix,Sebastian Vettel,Aston Martin,16,11,0
+2022,Spanish Grand Prix,Daniel Ricciardo,McLaren,9,12,0
+2022,Spanish Grand Prix,Pierre Gasly,AlphaTauri,14,13,0
+2022,Spanish Grand Prix,Mick Schumacher,Haas F1 Team,10,14,0
+2022,Spanish Grand Prix,Lance Stroll,Aston Martin,17,15,0
+2022,Spanish Grand Prix,Nicholas Latifi,Williams,19,16,0
+2022,Spanish Grand Prix,Kevin Magnussen,Haas F1 Team,8,17,0
+2022,Spanish Grand Prix,Alexander Albon,Williams,18,18,0
+2022,Spanish Grand Prix,Guanyu Zhou,Alfa Romeo,15,19,0
+2022,Spanish Grand Prix,Charles Leclerc,Ferrari,1,20,0
+2022,Monaco Grand Prix,Sergio Pérez,Red Bull,3,1,1
+2022,Monaco Grand Prix,Carlos Sainz,Ferrari,2,2,1
+2022,Monaco Grand Prix,Max Verstappen,Red Bull,4,3,1
+2022,Monaco Grand Prix,Charles Leclerc,Ferrari,1,4,0
+2022,Monaco Grand Prix,George Russell,Mercedes,6,5,0
+2022,Monaco Grand Prix,Lando Norris,McLaren,5,6,0
+2022,Monaco Grand Prix,Fernando Alonso,Alpine F1 Team,7,7,0
+2022,Monaco Grand Prix,Lewis Hamilton,Mercedes,8,8,0
+2022,Monaco Grand Prix,Valtteri Bottas,Alfa Romeo,12,9,0
+2022,Monaco Grand Prix,Sebastian Vettel,Aston Martin,9,10,0
+2022,Monaco Grand Prix,Pierre Gasly,AlphaTauri,17,11,0
+2022,Monaco Grand Prix,Esteban Ocon,Alpine F1 Team,10,12,0
+2022,Monaco Grand Prix,Daniel Ricciardo,McLaren,14,13,0
+2022,Monaco Grand Prix,Lance Stroll,Aston Martin,18,14,0
+2022,Monaco Grand Prix,Nicholas Latifi,Williams,19,15,0
+2022,Monaco Grand Prix,Guanyu Zhou,Alfa Romeo,20,16,0
+2022,Monaco Grand Prix,Yuki Tsunoda,AlphaTauri,11,17,0
+2022,Monaco Grand Prix,Alexander Albon,Williams,16,18,0
+2022,Monaco Grand Prix,Mick Schumacher,Haas F1 Team,15,19,0
+2022,Monaco Grand Prix,Kevin Magnussen,Haas F1 Team,13,20,0
+2022,Azerbaijan Grand Prix,Max Verstappen,Red Bull,3,1,1
+2022,Azerbaijan Grand Prix,Sergio Pérez,Red Bull,2,2,1
+2022,Azerbaijan Grand Prix,George Russell,Mercedes,5,3,1
+2022,Azerbaijan Grand Prix,Lewis Hamilton,Mercedes,7,4,0
+2022,Azerbaijan Grand Prix,Pierre Gasly,AlphaTauri,6,5,0
+2022,Azerbaijan Grand Prix,Sebastian Vettel,Aston Martin,9,6,0
+2022,Azerbaijan Grand Prix,Fernando Alonso,Alpine F1 Team,10,7,0
+2022,Azerbaijan Grand Prix,Daniel Ricciardo,McLaren,12,8,0
+2022,Azerbaijan Grand Prix,Lando Norris,McLaren,11,9,0
+2022,Azerbaijan Grand Prix,Esteban Ocon,Alpine F1 Team,13,10,0
+2022,Azerbaijan Grand Prix,Valtteri Bottas,Alfa Romeo,15,11,0
+2022,Azerbaijan Grand Prix,Alexander Albon,Williams,17,12,0
+2022,Azerbaijan Grand Prix,Yuki Tsunoda,AlphaTauri,8,13,0
+2022,Azerbaijan Grand Prix,Mick Schumacher,Haas F1 Team,20,14,0
+2022,Azerbaijan Grand Prix,Nicholas Latifi,Williams,18,15,0
+2022,Azerbaijan Grand Prix,Lance Stroll,Aston Martin,19,16,0
+2022,Azerbaijan Grand Prix,Kevin Magnussen,Haas F1 Team,16,17,0
+2022,Azerbaijan Grand Prix,Guanyu Zhou,Alfa Romeo,14,18,0
+2022,Azerbaijan Grand Prix,Charles Leclerc,Ferrari,1,19,0
+2022,Azerbaijan Grand Prix,Carlos Sainz,Ferrari,4,20,0
+2022,Canadian Grand Prix,Max Verstappen,Red Bull,1,1,1
+2022,Canadian Grand Prix,Carlos Sainz,Ferrari,3,2,1
+2022,Canadian Grand Prix,Lewis Hamilton,Mercedes,4,3,1
+2022,Canadian Grand Prix,George Russell,Mercedes,8,4,0
+2022,Canadian Grand Prix,Charles Leclerc,Ferrari,19,5,0
+2022,Canadian Grand Prix,Esteban Ocon,Alpine F1 Team,7,6,0
+2022,Canadian Grand Prix,Valtteri Bottas,Alfa Romeo,11,7,0
+2022,Canadian Grand Prix,Guanyu Zhou,Alfa Romeo,10,8,0
+2022,Canadian Grand Prix,Fernando Alonso,Alpine F1 Team,2,9,0
+2022,Canadian Grand Prix,Lance Stroll,Aston Martin,17,10,0
+2022,Canadian Grand Prix,Daniel Ricciardo,McLaren,9,11,0
+2022,Canadian Grand Prix,Sebastian Vettel,Aston Martin,16,12,0
+2022,Canadian Grand Prix,Alexander Albon,Williams,12,13,0
+2022,Canadian Grand Prix,Pierre Gasly,AlphaTauri,15,14,0
+2022,Canadian Grand Prix,Lando Norris,McLaren,14,15,0
+2022,Canadian Grand Prix,Nicholas Latifi,Williams,18,16,0
+2022,Canadian Grand Prix,Kevin Magnussen,Haas F1 Team,5,17,0
+2022,Canadian Grand Prix,Yuki Tsunoda,AlphaTauri,20,18,0
+2022,Canadian Grand Prix,Mick Schumacher,Haas F1 Team,6,19,0
+2022,Canadian Grand Prix,Sergio Pérez,Red Bull,13,20,0
+2022,British Grand Prix,Carlos Sainz,Ferrari,1,1,1
+2022,British Grand Prix,Sergio Pérez,Red Bull,4,2,1
+2022,British Grand Prix,Lewis Hamilton,Mercedes,5,3,1
+2022,British Grand Prix,Charles Leclerc,Ferrari,3,4,0
+2022,British Grand Prix,Fernando Alonso,Alpine F1 Team,7,5,0
+2022,British Grand Prix,Lando Norris,McLaren,6,6,0
+2022,British Grand Prix,Max Verstappen,Red Bull,2,7,0
+2022,British Grand Prix,Mick Schumacher,Haas F1 Team,19,8,0
+2022,British Grand Prix,Sebastian Vettel,Aston Martin,18,9,0
+2022,British Grand Prix,Kevin Magnussen,Haas F1 Team,17,10,0
+2022,British Grand Prix,Lance Stroll,Aston Martin,20,11,0
+2022,British Grand Prix,Nicholas Latifi,Williams,10,12,0
+2022,British Grand Prix,Daniel Ricciardo,McLaren,14,13,0
+2022,British Grand Prix,Yuki Tsunoda,AlphaTauri,13,14,0
+2022,British Grand Prix,Esteban Ocon,Alpine F1 Team,15,15,0
+2022,British Grand Prix,Pierre Gasly,AlphaTauri,11,16,0
+2022,British Grand Prix,Valtteri Bottas,Alfa Romeo,12,17,0
+2022,British Grand Prix,George Russell,Mercedes,8,18,0
+2022,British Grand Prix,Guanyu Zhou,Alfa Romeo,9,19,0
+2022,British Grand Prix,Alexander Albon,Williams,16,20,0
+2022,Austrian Grand Prix,Charles Leclerc,Ferrari,2,1,1
+2022,Austrian Grand Prix,Max Verstappen,Red Bull,1,2,1
+2022,Austrian Grand Prix,Lewis Hamilton,Mercedes,8,3,1
+2022,Austrian Grand Prix,George Russell,Mercedes,4,4,0
+2022,Austrian Grand Prix,Esteban Ocon,Alpine F1 Team,6,5,0
+2022,Austrian Grand Prix,Mick Schumacher,Haas F1 Team,9,6,0
+2022,Austrian Grand Prix,Lando Norris,McLaren,10,7,0
+2022,Austrian Grand Prix,Kevin Magnussen,Haas F1 Team,7,8,0
+2022,Austrian Grand Prix,Daniel Ricciardo,McLaren,11,9,0
+2022,Austrian Grand Prix,Fernando Alonso,Alpine F1 Team,19,10,0
+2022,Austrian Grand Prix,Valtteri Bottas,Alfa Romeo,20,11,0
+2022,Austrian Grand Prix,Alexander Albon,Williams,15,12,0
+2022,Austrian Grand Prix,Lance Stroll,Aston Martin,12,13,0
+2022,Austrian Grand Prix,Guanyu Zhou,Alfa Romeo,13,14,0
+2022,Austrian Grand Prix,Pierre Gasly,AlphaTauri,14,15,0
+2022,Austrian Grand Prix,Yuki Tsunoda,AlphaTauri,16,16,0
+2022,Austrian Grand Prix,Sebastian Vettel,Aston Martin,18,17,0
+2022,Austrian Grand Prix,Carlos Sainz,Ferrari,3,18,0
+2022,Austrian Grand Prix,Nicholas Latifi,Williams,17,19,0
+2022,Austrian Grand Prix,Sergio Pérez,Red Bull,5,20,0
+2022,French Grand Prix,Max Verstappen,Red Bull,2,1,1
+2022,French Grand Prix,Lewis Hamilton,Mercedes,4,2,1
+2022,French Grand Prix,George Russell,Mercedes,6,3,1
+2022,French Grand Prix,Sergio Pérez,Red Bull,3,4,0
+2022,French Grand Prix,Carlos Sainz,Ferrari,19,5,0
+2022,French Grand Prix,Fernando Alonso,Alpine F1 Team,7,6,0
+2022,French Grand Prix,Lando Norris,McLaren,5,7,0
+2022,French Grand Prix,Esteban Ocon,Alpine F1 Team,10,8,0
+2022,French Grand Prix,Daniel Ricciardo,McLaren,9,9,0
+2022,French Grand Prix,Lance Stroll,Aston Martin,15,10,0
+2022,French Grand Prix,Sebastian Vettel,Aston Martin,12,11,0
+2022,French Grand Prix,Pierre Gasly,AlphaTauri,14,12,0
+2022,French Grand Prix,Alexander Albon,Williams,13,13,0
+2022,French Grand Prix,Valtteri Bottas,Alfa Romeo,11,14,0
+2022,French Grand Prix,Mick Schumacher,Haas F1 Team,17,15,0
+2022,French Grand Prix,Guanyu Zhou,Alfa Romeo,16,16,0
+2022,French Grand Prix,Nicholas Latifi,Williams,18,17,0
+2022,French Grand Prix,Kevin Magnussen,Haas F1 Team,20,18,0
+2022,French Grand Prix,Charles Leclerc,Ferrari,1,19,0
+2022,French Grand Prix,Yuki Tsunoda,AlphaTauri,8,20,0
+2022,Hungarian Grand Prix,Max Verstappen,Red Bull,10,1,1
+2022,Hungarian Grand Prix,Lewis Hamilton,Mercedes,7,2,1
+2022,Hungarian Grand Prix,George Russell,Mercedes,1,3,1
+2022,Hungarian Grand Prix,Carlos Sainz,Ferrari,2,4,0
+2022,Hungarian Grand Prix,Sergio Pérez,Red Bull,11,5,0
+2022,Hungarian Grand Prix,Charles Leclerc,Ferrari,3,6,0
+2022,Hungarian Grand Prix,Lando Norris,McLaren,4,7,0
+2022,Hungarian Grand Prix,Fernando Alonso,Alpine F1 Team,6,8,0
+2022,Hungarian Grand Prix,Esteban Ocon,Alpine F1 Team,5,9,0
+2022,Hungarian Grand Prix,Sebastian Vettel,Aston Martin,18,10,0
+2022,Hungarian Grand Prix,Lance Stroll,Aston Martin,14,11,0
+2022,Hungarian Grand Prix,Pierre Gasly,AlphaTauri,20,12,0
+2022,Hungarian Grand Prix,Guanyu Zhou,Alfa Romeo,12,13,0
+2022,Hungarian Grand Prix,Mick Schumacher,Haas F1 Team,15,14,0
+2022,Hungarian Grand Prix,Daniel Ricciardo,McLaren,9,15,0
+2022,Hungarian Grand Prix,Kevin Magnussen,Haas F1 Team,13,16,0
+2022,Hungarian Grand Prix,Alexander Albon,Williams,17,17,0
+2022,Hungarian Grand Prix,Nicholas Latifi,Williams,19,18,0
+2022,Hungarian Grand Prix,Yuki Tsunoda,AlphaTauri,16,19,0
+2022,Hungarian Grand Prix,Valtteri Bottas,Alfa Romeo,8,20,0
+2022,Belgian Grand Prix,Max Verstappen,Red Bull,14,1,1
+2022,Belgian Grand Prix,Sergio Pérez,Red Bull,2,2,1
+2022,Belgian Grand Prix,Carlos Sainz,Ferrari,1,3,1
+2022,Belgian Grand Prix,George Russell,Mercedes,5,4,0
+2022,Belgian Grand Prix,Fernando Alonso,Alpine F1 Team,3,5,0
+2022,Belgian Grand Prix,Charles Leclerc,Ferrari,15,6,0
+2022,Belgian Grand Prix,Esteban Ocon,Alpine F1 Team,16,7,0
+2022,Belgian Grand Prix,Sebastian Vettel,Aston Martin,10,8,0
+2022,Belgian Grand Prix,Pierre Gasly,AlphaTauri,20,9,0
+2022,Belgian Grand Prix,Alexander Albon,Williams,6,10,0
+2022,Belgian Grand Prix,Lance Stroll,Aston Martin,9,11,0
+2022,Belgian Grand Prix,Lando Norris,McLaren,17,12,0
+2022,Belgian Grand Prix,Yuki Tsunoda,AlphaTauri,20,13,0
+2022,Belgian Grand Prix,Guanyu Zhou,Alfa Romeo,18,14,0
+2022,Belgian Grand Prix,Daniel Ricciardo,McLaren,7,15,0
+2022,Belgian Grand Prix,Kevin Magnussen,Haas F1 Team,12,16,0
+2022,Belgian Grand Prix,Mick Schumacher,Haas F1 Team,19,17,0
+2022,Belgian Grand Prix,Nicholas Latifi,Williams,11,18,0
+2022,Belgian Grand Prix,Valtteri Bottas,Alfa Romeo,13,19,0
+2022,Belgian Grand Prix,Lewis Hamilton,Mercedes,4,20,0
+2022,Dutch Grand Prix,Max Verstappen,Red Bull,1,1,1
+2022,Dutch Grand Prix,George Russell,Mercedes,6,2,1
+2022,Dutch Grand Prix,Charles Leclerc,Ferrari,2,3,1
+2022,Dutch Grand Prix,Lewis Hamilton,Mercedes,4,4,0
+2022,Dutch Grand Prix,Sergio Pérez,Red Bull,5,5,0
+2022,Dutch Grand Prix,Fernando Alonso,Alpine F1 Team,13,6,0
+2022,Dutch Grand Prix,Lando Norris,McLaren,7,7,0
+2022,Dutch Grand Prix,Carlos Sainz,Ferrari,3,8,0
+2022,Dutch Grand Prix,Esteban Ocon,Alpine F1 Team,12,9,0
+2022,Dutch Grand Prix,Lance Stroll,Aston Martin,10,10,0
+2022,Dutch Grand Prix,Pierre Gasly,AlphaTauri,11,11,0
+2022,Dutch Grand Prix,Alexander Albon,Williams,15,12,0
+2022,Dutch Grand Prix,Mick Schumacher,Haas F1 Team,8,13,0
+2022,Dutch Grand Prix,Sebastian Vettel,Aston Martin,19,14,0
+2022,Dutch Grand Prix,Kevin Magnussen,Haas F1 Team,18,15,0
+2022,Dutch Grand Prix,Guanyu Zhou,Alfa Romeo,14,16,0
+2022,Dutch Grand Prix,Daniel Ricciardo,McLaren,17,17,0
+2022,Dutch Grand Prix,Nicholas Latifi,Williams,20,18,0
+2022,Dutch Grand Prix,Valtteri Bottas,Alfa Romeo,16,19,0
+2022,Dutch Grand Prix,Yuki Tsunoda,AlphaTauri,9,20,0
+2022,Italian Grand Prix,Max Verstappen,Red Bull,7,1,1
+2022,Italian Grand Prix,Charles Leclerc,Ferrari,1,2,1
+2022,Italian Grand Prix,George Russell,Mercedes,2,3,1
+2022,Italian Grand Prix,Carlos Sainz,Ferrari,18,4,0
+2022,Italian Grand Prix,Lewis Hamilton,Mercedes,19,5,0
+2022,Italian Grand Prix,Sergio Pérez,Red Bull,13,6,0
+2022,Italian Grand Prix,Lando Norris,McLaren,3,7,0
+2022,Italian Grand Prix,Pierre Gasly,AlphaTauri,5,8,0
+2022,Italian Grand Prix,Nyck de Vries,Williams,8,9,0
+2022,Italian Grand Prix,Guanyu Zhou,Alfa Romeo,9,10,0
+2022,Italian Grand Prix,Esteban Ocon,Alpine F1 Team,14,11,0
+2022,Italian Grand Prix,Mick Schumacher,Haas F1 Team,17,12,0
+2022,Italian Grand Prix,Valtteri Bottas,Alfa Romeo,15,13,0
+2022,Italian Grand Prix,Yuki Tsunoda,AlphaTauri,20,14,0
+2022,Italian Grand Prix,Nicholas Latifi,Williams,10,15,0
+2022,Italian Grand Prix,Kevin Magnussen,Haas F1 Team,16,16,0
+2022,Italian Grand Prix,Daniel Ricciardo,McLaren,4,17,0
+2022,Italian Grand Prix,Lance Stroll,Aston Martin,12,18,0
+2022,Italian Grand Prix,Fernando Alonso,Alpine F1 Team,6,19,0
+2022,Italian Grand Prix,Sebastian Vettel,Aston Martin,11,20,0
+2022,Singapore Grand Prix,Sergio Pérez,Red Bull,2,1,1
+2022,Singapore Grand Prix,Charles Leclerc,Ferrari,1,2,1
+2022,Singapore Grand Prix,Carlos Sainz,Ferrari,4,3,1
+2022,Singapore Grand Prix,Lando Norris,McLaren,6,4,0
+2022,Singapore Grand Prix,Daniel Ricciardo,McLaren,16,5,0
+2022,Singapore Grand Prix,Lance Stroll,Aston Martin,11,6,0
+2022,Singapore Grand Prix,Max Verstappen,Red Bull,8,7,0
+2022,Singapore Grand Prix,Sebastian Vettel,Aston Martin,13,8,0
+2022,Singapore Grand Prix,Lewis Hamilton,Mercedes,3,9,0
+2022,Singapore Grand Prix,Pierre Gasly,AlphaTauri,7,10,0
+2022,Singapore Grand Prix,Valtteri Bottas,Alfa Romeo,15,11,0
+2022,Singapore Grand Prix,Kevin Magnussen,Haas F1 Team,9,12,0
+2022,Singapore Grand Prix,Mick Schumacher,Haas F1 Team,12,13,0
+2022,Singapore Grand Prix,George Russell,Mercedes,20,14,0
+2022,Singapore Grand Prix,Yuki Tsunoda,AlphaTauri,10,15,0
+2022,Singapore Grand Prix,Esteban Ocon,Alpine F1 Team,17,16,0
+2022,Singapore Grand Prix,Alexander Albon,Williams,18,17,0
+2022,Singapore Grand Prix,Fernando Alonso,Alpine F1 Team,5,18,0
+2022,Singapore Grand Prix,Nicholas Latifi,Williams,19,19,0
+2022,Singapore Grand Prix,Guanyu Zhou,Alfa Romeo,14,20,0
+2022,Japanese Grand Prix,Max Verstappen,Red Bull,1,1,1
+2022,Japanese Grand Prix,Sergio Pérez,Red Bull,4,2,1
+2022,Japanese Grand Prix,Charles Leclerc,Ferrari,2,3,1
+2022,Japanese Grand Prix,Esteban Ocon,Alpine F1 Team,5,4,0
+2022,Japanese Grand Prix,Lewis Hamilton,Mercedes,6,5,0
+2022,Japanese Grand Prix,Sebastian Vettel,Aston Martin,9,6,0
+2022,Japanese Grand Prix,Fernando Alonso,Alpine F1 Team,7,7,0
+2022,Japanese Grand Prix,George Russell,Mercedes,8,8,0
+2022,Japanese Grand Prix,Nicholas Latifi,Williams,20,9,0
+2022,Japanese Grand Prix,Lando Norris,McLaren,10,10,0
+2022,Japanese Grand Prix,Daniel Ricciardo,McLaren,11,11,0
+2022,Japanese Grand Prix,Lance Stroll,Aston Martin,19,12,0
+2022,Japanese Grand Prix,Yuki Tsunoda,AlphaTauri,13,13,0
+2022,Japanese Grand Prix,Kevin Magnussen,Haas F1 Team,18,14,0
+2022,Japanese Grand Prix,Valtteri Bottas,Alfa Romeo,12,15,0
+2022,Japanese Grand Prix,Guanyu Zhou,Alfa Romeo,14,16,0
+2022,Japanese Grand Prix,Mick Schumacher,Haas F1 Team,15,17,0
+2022,Japanese Grand Prix,Pierre Gasly,AlphaTauri,17,18,0
+2022,Japanese Grand Prix,Carlos Sainz,Ferrari,3,19,0
+2022,Japanese Grand Prix,Alexander Albon,Williams,16,20,0
+2022,United States Grand Prix,Max Verstappen,Red Bull,2,1,1
+2022,United States Grand Prix,Lewis Hamilton,Mercedes,3,2,1
+2022,United States Grand Prix,Charles Leclerc,Ferrari,12,3,1
+2022,United States Grand Prix,Sergio Pérez,Red Bull,9,4,0
+2022,United States Grand Prix,George Russell,Mercedes,4,5,0
+2022,United States Grand Prix,Lando Norris,McLaren,6,6,0
+2022,United States Grand Prix,Fernando Alonso,Alpine F1 Team,14,7,0
+2022,United States Grand Prix,Sebastian Vettel,Aston Martin,10,8,0
+2022,United States Grand Prix,Kevin Magnussen,Haas F1 Team,13,9,0
+2022,United States Grand Prix,Yuki Tsunoda,AlphaTauri,19,10,0
+2022,United States Grand Prix,Esteban Ocon,Alpine F1 Team,20,11,0
+2022,United States Grand Prix,Guanyu Zhou,Alfa Romeo,18,12,0
+2022,United States Grand Prix,Alexander Albon,Williams,8,13,0
+2022,United States Grand Prix,Pierre Gasly,AlphaTauri,11,14,0
+2022,United States Grand Prix,Mick Schumacher,Haas F1 Team,16,15,0
+2022,United States Grand Prix,Daniel Ricciardo,McLaren,15,16,0
+2022,United States Grand Prix,Nicholas Latifi,Williams,17,17,0
+2022,United States Grand Prix,Lance Stroll,Aston Martin,5,18,0
+2022,United States Grand Prix,Valtteri Bottas,Alfa Romeo,7,19,0
+2022,United States Grand Prix,Carlos Sainz,Ferrari,1,20,0
+2022,Mexico City Grand Prix,Max Verstappen,Red Bull,1,1,1
+2022,Mexico City Grand Prix,Lewis Hamilton,Mercedes,3,2,1
+2022,Mexico City Grand Prix,Sergio Pérez,Red Bull,4,3,1
+2022,Mexico City Grand Prix,George Russell,Mercedes,2,4,0
+2022,Mexico City Grand Prix,Carlos Sainz,Ferrari,5,5,0
+2022,Mexico City Grand Prix,Charles Leclerc,Ferrari,7,6,0
+2022,Mexico City Grand Prix,Daniel Ricciardo,McLaren,11,7,0
+2022,Mexico City Grand Prix,Esteban Ocon,Alpine F1 Team,10,8,0
+2022,Mexico City Grand Prix,Lando Norris,McLaren,8,9,0
+2022,Mexico City Grand Prix,Valtteri Bottas,Alfa Romeo,6,10,0
+2022,Mexico City Grand Prix,Pierre Gasly,AlphaTauri,14,11,0
+2022,Mexico City Grand Prix,Alexander Albon,Williams,17,12,0
+2022,Mexico City Grand Prix,Guanyu Zhou,Alfa Romeo,12,13,0
+2022,Mexico City Grand Prix,Sebastian Vettel,Aston Martin,16,14,0
+2022,Mexico City Grand Prix,Lance Stroll,Aston Martin,20,15,0
+2022,Mexico City Grand Prix,Mick Schumacher,Haas F1 Team,15,16,0
+2022,Mexico City Grand Prix,Kevin Magnussen,Haas F1 Team,19,17,0
+2022,Mexico City Grand Prix,Nicholas Latifi,Williams,18,18,0
+2022,Mexico City Grand Prix,Fernando Alonso,Alpine F1 Team,9,19,0
+2022,Mexico City Grand Prix,Yuki Tsunoda,AlphaTauri,13,20,0
+2022,São Paulo Grand Prix,George Russell,Mercedes,1,1,1
+2022,São Paulo Grand Prix,Lewis Hamilton,Mercedes,2,2,1
+2022,São Paulo Grand Prix,Carlos Sainz,Ferrari,7,3,1
+2022,São Paulo Grand Prix,Charles Leclerc,Ferrari,5,4,0
+2022,São Paulo Grand Prix,Fernando Alonso,Alpine F1 Team,17,5,0
+2022,São Paulo Grand Prix,Max Verstappen,Red Bull,3,6,0
+2022,São Paulo Grand Prix,Sergio Pérez,Red Bull,4,7,0
+2022,São Paulo Grand Prix,Esteban Ocon,Alpine F1 Team,16,8,0
+2022,São Paulo Grand Prix,Valtteri Bottas,Alfa Romeo,14,9,0
+2022,São Paulo Grand Prix,Lance Stroll,Aston Martin,15,10,0
+2022,São Paulo Grand Prix,Sebastian Vettel,Aston Martin,9,11,0
+2022,São Paulo Grand Prix,Guanyu Zhou,Alfa Romeo,13,12,0
+2022,São Paulo Grand Prix,Mick Schumacher,Haas F1 Team,12,13,0
+2022,São Paulo Grand Prix,Pierre Gasly,AlphaTauri,10,14,0
+2022,São Paulo Grand Prix,Alexander Albon,Williams,19,15,0
+2022,São Paulo Grand Prix,Nicholas Latifi,Williams,18,16,0
+2022,São Paulo Grand Prix,Yuki Tsunoda,AlphaTauri,20,17,0
+2022,São Paulo Grand Prix,Lando Norris,McLaren,6,18,0
+2022,São Paulo Grand Prix,Kevin Magnussen,Haas F1 Team,8,19,0
+2022,São Paulo Grand Prix,Daniel Ricciardo,McLaren,11,20,0
+2022,Abu Dhabi Grand Prix,Max Verstappen,Red Bull,1,1,1
+2022,Abu Dhabi Grand Prix,Charles Leclerc,Ferrari,3,2,1
+2022,Abu Dhabi Grand Prix,Sergio Pérez,Red Bull,2,3,1
+2022,Abu Dhabi Grand Prix,Carlos Sainz,Ferrari,4,4,0
+2022,Abu Dhabi Grand Prix,George Russell,Mercedes,6,5,0
+2022,Abu Dhabi Grand Prix,Lando Norris,McLaren,7,6,0
+2022,Abu Dhabi Grand Prix,Esteban Ocon,Alpine F1 Team,8,7,0
+2022,Abu Dhabi Grand Prix,Lance Stroll,Aston Martin,14,8,0
+2022,Abu Dhabi Grand Prix,Daniel Ricciardo,McLaren,13,9,0
+2022,Abu Dhabi Grand Prix,Sebastian Vettel,Aston Martin,9,10,0
+2022,Abu Dhabi Grand Prix,Yuki Tsunoda,AlphaTauri,11,11,0
+2022,Abu Dhabi Grand Prix,Guanyu Zhou,Alfa Romeo,15,12,0
+2022,Abu Dhabi Grand Prix,Alexander Albon,Williams,19,13,0
+2022,Abu Dhabi Grand Prix,Pierre Gasly,AlphaTauri,17,14,0
+2022,Abu Dhabi Grand Prix,Valtteri Bottas,Alfa Romeo,18,15,0
+2022,Abu Dhabi Grand Prix,Mick Schumacher,Haas F1 Team,12,16,0
+2022,Abu Dhabi Grand Prix,Kevin Magnussen,Haas F1 Team,16,17,0
+2022,Abu Dhabi Grand Prix,Lewis Hamilton,Mercedes,5,18,0
+2022,Abu Dhabi Grand Prix,Nicholas Latifi,Williams,20,19,0
+2022,Abu Dhabi Grand Prix,Fernando Alonso,Alpine F1 Team,10,20,0
+2023,Bahrain Grand Prix,Max Verstappen,Red Bull,1,1,1
+2023,Bahrain Grand Prix,Sergio Pérez,Red Bull,2,2,1
+2023,Bahrain Grand Prix,Fernando Alonso,Aston Martin,5,3,1
+2023,Bahrain Grand Prix,Carlos Sainz,Ferrari,4,4,0
+2023,Bahrain Grand Prix,Lewis Hamilton,Mercedes,7,5,0
+2023,Bahrain Grand Prix,Lance Stroll,Aston Martin,8,6,0
+2023,Bahrain Grand Prix,George Russell,Mercedes,6,7,0
+2023,Bahrain Grand Prix,Valtteri Bottas,Alfa Romeo,12,8,0
+2023,Bahrain Grand Prix,Pierre Gasly,Alpine F1 Team,20,9,0
+2023,Bahrain Grand Prix,Alexander Albon,Williams,15,10,0
+2023,Bahrain Grand Prix,Yuki Tsunoda,AlphaTauri,14,11,0
+2023,Bahrain Grand Prix,Logan Sargeant,Williams,16,12,0
+2023,Bahrain Grand Prix,Kevin Magnussen,Haas F1 Team,17,13,0
+2023,Bahrain Grand Prix,Nyck de Vries,AlphaTauri,19,14,0
+2023,Bahrain Grand Prix,Nico Hülkenberg,Haas F1 Team,10,15,0
+2023,Bahrain Grand Prix,Guanyu Zhou,Alfa Romeo,13,16,0
+2023,Bahrain Grand Prix,Lando Norris,McLaren,11,17,0
+2023,Bahrain Grand Prix,Esteban Ocon,Alpine F1 Team,9,18,0
+2023,Bahrain Grand Prix,Charles Leclerc,Ferrari,3,19,0
+2023,Bahrain Grand Prix,Oscar Piastri,McLaren,18,20,0
+2023,Saudi Arabian Grand Prix,Sergio Pérez,Red Bull,1,1,1
+2023,Saudi Arabian Grand Prix,Max Verstappen,Red Bull,15,2,1
+2023,Saudi Arabian Grand Prix,Fernando Alonso,Aston Martin,2,3,1
+2023,Saudi Arabian Grand Prix,George Russell,Mercedes,3,4,0
+2023,Saudi Arabian Grand Prix,Lewis Hamilton,Mercedes,7,5,0
+2023,Saudi Arabian Grand Prix,Carlos Sainz,Ferrari,4,6,0
+2023,Saudi Arabian Grand Prix,Charles Leclerc,Ferrari,12,7,0
+2023,Saudi Arabian Grand Prix,Esteban Ocon,Alpine F1 Team,6,8,0
+2023,Saudi Arabian Grand Prix,Pierre Gasly,Alpine F1 Team,9,9,0
+2023,Saudi Arabian Grand Prix,Kevin Magnussen,Haas F1 Team,13,10,0
+2023,Saudi Arabian Grand Prix,Yuki Tsunoda,AlphaTauri,16,11,0
+2023,Saudi Arabian Grand Prix,Nico Hülkenberg,Haas F1 Team,10,12,0
+2023,Saudi Arabian Grand Prix,Guanyu Zhou,Alfa Romeo,11,13,0
+2023,Saudi Arabian Grand Prix,Nyck de Vries,AlphaTauri,18,14,0
+2023,Saudi Arabian Grand Prix,Oscar Piastri,McLaren,8,15,0
+2023,Saudi Arabian Grand Prix,Logan Sargeant,Williams,20,16,0
+2023,Saudi Arabian Grand Prix,Lando Norris,McLaren,19,17,0
+2023,Saudi Arabian Grand Prix,Valtteri Bottas,Alfa Romeo,14,18,0
+2023,Saudi Arabian Grand Prix,Alexander Albon,Williams,17,19,0
+2023,Saudi Arabian Grand Prix,Lance Stroll,Aston Martin,5,20,0
+2023,Australian Grand Prix,Max Verstappen,Red Bull,1,1,1
+2023,Australian Grand Prix,Lewis Hamilton,Mercedes,3,2,1
+2023,Australian Grand Prix,Fernando Alonso,Aston Martin,4,3,1
+2023,Australian Grand Prix,Lance Stroll,Aston Martin,6,4,0
+2023,Australian Grand Prix,Sergio Pérez,Red Bull,20,5,0
+2023,Australian Grand Prix,Lando Norris,McLaren,13,6,0
+2023,Australian Grand Prix,Nico Hülkenberg,Haas F1 Team,10,7,0
+2023,Australian Grand Prix,Oscar Piastri,McLaren,16,8,0
+2023,Australian Grand Prix,Guanyu Zhou,Alfa Romeo,17,9,0
+2023,Australian Grand Prix,Yuki Tsunoda,AlphaTauri,12,10,0
+2023,Australian Grand Prix,Valtteri Bottas,Alfa Romeo,20,11,0
+2023,Australian Grand Prix,Carlos Sainz,Ferrari,5,12,0
+2023,Australian Grand Prix,Pierre Gasly,Alpine F1 Team,9,13,0
+2023,Australian Grand Prix,Esteban Ocon,Alpine F1 Team,11,14,0
+2023,Australian Grand Prix,Nyck de Vries,AlphaTauri,15,15,0
+2023,Australian Grand Prix,Logan Sargeant,Williams,18,16,0
+2023,Australian Grand Prix,Kevin Magnussen,Haas F1 Team,14,17,0
+2023,Australian Grand Prix,George Russell,Mercedes,2,18,0
+2023,Australian Grand Prix,Alexander Albon,Williams,8,19,0
+2023,Australian Grand Prix,Charles Leclerc,Ferrari,7,20,0
+2023,Azerbaijan Grand Prix,Sergio Pérez,Red Bull,3,1,1
+2023,Azerbaijan Grand Prix,Max Verstappen,Red Bull,2,2,1
+2023,Azerbaijan Grand Prix,Charles Leclerc,Ferrari,1,3,1
+2023,Azerbaijan Grand Prix,Fernando Alonso,Aston Martin,6,4,0
+2023,Azerbaijan Grand Prix,Carlos Sainz,Ferrari,4,5,0
+2023,Azerbaijan Grand Prix,Lewis Hamilton,Mercedes,5,6,0
+2023,Azerbaijan Grand Prix,Lance Stroll,Aston Martin,9,7,0
+2023,Azerbaijan Grand Prix,George Russell,Mercedes,11,8,0
+2023,Azerbaijan Grand Prix,Lando Norris,McLaren,7,9,0
+2023,Azerbaijan Grand Prix,Yuki Tsunoda,AlphaTauri,8,10,0
+2023,Azerbaijan Grand Prix,Oscar Piastri,McLaren,10,11,0
+2023,Azerbaijan Grand Prix,Alexander Albon,Williams,12,12,0
+2023,Azerbaijan Grand Prix,Kevin Magnussen,Haas F1 Team,16,13,0
+2023,Azerbaijan Grand Prix,Pierre Gasly,Alpine F1 Team,17,14,0
+2023,Azerbaijan Grand Prix,Esteban Ocon,Alpine F1 Team,20,15,0
+2023,Azerbaijan Grand Prix,Logan Sargeant,Williams,14,16,0
+2023,Azerbaijan Grand Prix,Nico Hülkenberg,Haas F1 Team,20,17,0
+2023,Azerbaijan Grand Prix,Valtteri Bottas,Alfa Romeo,13,18,0
+2023,Azerbaijan Grand Prix,Guanyu Zhou,Alfa Romeo,15,19,0
+2023,Azerbaijan Grand Prix,Nyck de Vries,AlphaTauri,18,20,0
+2023,Miami Grand Prix,Max Verstappen,Red Bull,9,1,1
+2023,Miami Grand Prix,Sergio Pérez,Red Bull,1,2,1
+2023,Miami Grand Prix,Fernando Alonso,Aston Martin,2,3,1
+2023,Miami Grand Prix,George Russell,Mercedes,6,4,0
+2023,Miami Grand Prix,Carlos Sainz,Ferrari,3,5,0
+2023,Miami Grand Prix,Lewis Hamilton,Mercedes,13,6,0
+2023,Miami Grand Prix,Charles Leclerc,Ferrari,7,7,0
+2023,Miami Grand Prix,Pierre Gasly,Alpine F1 Team,5,8,0
+2023,Miami Grand Prix,Esteban Ocon,Alpine F1 Team,8,9,0
+2023,Miami Grand Prix,Kevin Magnussen,Haas F1 Team,4,10,0
+2023,Miami Grand Prix,Yuki Tsunoda,AlphaTauri,17,11,0
+2023,Miami Grand Prix,Lance Stroll,Aston Martin,18,12,0
+2023,Miami Grand Prix,Valtteri Bottas,Alfa Romeo,10,13,0
+2023,Miami Grand Prix,Alexander Albon,Williams,11,14,0
+2023,Miami Grand Prix,Nico Hülkenberg,Haas F1 Team,12,15,0
+2023,Miami Grand Prix,Guanyu Zhou,Alfa Romeo,14,16,0
+2023,Miami Grand Prix,Lando Norris,McLaren,16,17,0
+2023,Miami Grand Prix,Nyck de Vries,AlphaTauri,15,18,0
+2023,Miami Grand Prix,Oscar Piastri,McLaren,19,19,0
+2023,Miami Grand Prix,Logan Sargeant,Williams,20,20,0
+2023,Monaco Grand Prix,Max Verstappen,Red Bull,1,1,1
+2023,Monaco Grand Prix,Fernando Alonso,Aston Martin,2,2,1
+2023,Monaco Grand Prix,Esteban Ocon,Alpine F1 Team,3,3,1
+2023,Monaco Grand Prix,Lewis Hamilton,Mercedes,5,4,0
+2023,Monaco Grand Prix,George Russell,Mercedes,8,5,0
+2023,Monaco Grand Prix,Charles Leclerc,Ferrari,6,6,0
+2023,Monaco Grand Prix,Pierre Gasly,Alpine F1 Team,7,7,0
+2023,Monaco Grand Prix,Carlos Sainz,Ferrari,4,8,0
+2023,Monaco Grand Prix,Lando Norris,McLaren,10,9,0
+2023,Monaco Grand Prix,Oscar Piastri,McLaren,11,10,0
+2023,Monaco Grand Prix,Valtteri Bottas,Alfa Romeo,15,11,0
+2023,Monaco Grand Prix,Nyck de Vries,AlphaTauri,12,12,0
+2023,Monaco Grand Prix,Guanyu Zhou,Alfa Romeo,19,13,0
+2023,Monaco Grand Prix,Alexander Albon,Williams,13,14,0
+2023,Monaco Grand Prix,Yuki Tsunoda,AlphaTauri,9,15,0
+2023,Monaco Grand Prix,Sergio Pérez,Red Bull,20,16,0
+2023,Monaco Grand Prix,Nico Hülkenberg,Haas F1 Team,18,17,0
+2023,Monaco Grand Prix,Logan Sargeant,Williams,16,18,0
+2023,Monaco Grand Prix,Kevin Magnussen,Haas F1 Team,17,19,0
+2023,Monaco Grand Prix,Lance Stroll,Aston Martin,14,20,0
+2023,Spanish Grand Prix,Max Verstappen,Red Bull,1,1,1
+2023,Spanish Grand Prix,Lewis Hamilton,Mercedes,4,2,1
+2023,Spanish Grand Prix,George Russell,Mercedes,12,3,1
+2023,Spanish Grand Prix,Sergio Pérez,Red Bull,11,4,0
+2023,Spanish Grand Prix,Carlos Sainz,Ferrari,2,5,0
+2023,Spanish Grand Prix,Lance Stroll,Aston Martin,5,6,0
+2023,Spanish Grand Prix,Fernando Alonso,Aston Martin,8,7,0
+2023,Spanish Grand Prix,Esteban Ocon,Alpine F1 Team,6,8,0
+2023,Spanish Grand Prix,Guanyu Zhou,Alfa Romeo,13,9,0
+2023,Spanish Grand Prix,Pierre Gasly,Alpine F1 Team,10,10,0
+2023,Spanish Grand Prix,Charles Leclerc,Ferrari,19,11,0
+2023,Spanish Grand Prix,Yuki Tsunoda,AlphaTauri,15,12,0
+2023,Spanish Grand Prix,Oscar Piastri,McLaren,9,13,0
+2023,Spanish Grand Prix,Nyck de Vries,AlphaTauri,14,14,0
+2023,Spanish Grand Prix,Nico Hülkenberg,Haas F1 Team,7,15,0
+2023,Spanish Grand Prix,Alexander Albon,Williams,18,16,0
+2023,Spanish Grand Prix,Lando Norris,McLaren,3,17,0
+2023,Spanish Grand Prix,Kevin Magnussen,Haas F1 Team,17,18,0
+2023,Spanish Grand Prix,Valtteri Bottas,Alfa Romeo,16,19,0
+2023,Spanish Grand Prix,Logan Sargeant,Williams,20,20,0
+2023,Canadian Grand Prix,Max Verstappen,Red Bull,1,1,1
+2023,Canadian Grand Prix,Fernando Alonso,Aston Martin,2,2,1
+2023,Canadian Grand Prix,Lewis Hamilton,Mercedes,3,3,1
+2023,Canadian Grand Prix,Charles Leclerc,Ferrari,10,4,0
+2023,Canadian Grand Prix,Carlos Sainz,Ferrari,11,5,0
+2023,Canadian Grand Prix,Sergio Pérez,Red Bull,12,6,0
+2023,Canadian Grand Prix,Alexander Albon,Williams,9,7,0
+2023,Canadian Grand Prix,Esteban Ocon,Alpine F1 Team,6,8,0
+2023,Canadian Grand Prix,Lance Stroll,Aston Martin,16,9,0
+2023,Canadian Grand Prix,Valtteri Bottas,Alfa Romeo,14,10,0
+2023,Canadian Grand Prix,Oscar Piastri,McLaren,8,11,0
+2023,Canadian Grand Prix,Pierre Gasly,Alpine F1 Team,15,12,0
+2023,Canadian Grand Prix,Lando Norris,McLaren,7,13,0
+2023,Canadian Grand Prix,Yuki Tsunoda,AlphaTauri,19,14,0
+2023,Canadian Grand Prix,Nico Hülkenberg,Haas F1 Team,5,15,0
+2023,Canadian Grand Prix,Guanyu Zhou,Alfa Romeo,20,16,0
+2023,Canadian Grand Prix,Kevin Magnussen,Haas F1 Team,13,17,0
+2023,Canadian Grand Prix,Nyck de Vries,AlphaTauri,17,18,0
+2023,Canadian Grand Prix,George Russell,Mercedes,4,19,0
+2023,Canadian Grand Prix,Logan Sargeant,Williams,18,20,0
+2023,Austrian Grand Prix,Max Verstappen,Red Bull,1,1,1
+2023,Austrian Grand Prix,Charles Leclerc,Ferrari,2,2,1
+2023,Austrian Grand Prix,Sergio Pérez,Red Bull,15,3,1
+2023,Austrian Grand Prix,Lando Norris,McLaren,4,4,0
+2023,Austrian Grand Prix,Fernando Alonso,Aston Martin,7,5,0
+2023,Austrian Grand Prix,Carlos Sainz,Ferrari,3,6,0
+2023,Austrian Grand Prix,George Russell,Mercedes,11,7,0
+2023,Austrian Grand Prix,Lewis Hamilton,Mercedes,5,8,0
+2023,Austrian Grand Prix,Lance Stroll,Aston Martin,6,9,0
+2023,Austrian Grand Prix,Pierre Gasly,Alpine F1 Team,9,10,0
+2023,Austrian Grand Prix,Alexander Albon,Williams,10,11,0
+2023,Austrian Grand Prix,Guanyu Zhou,Alfa Romeo,17,12,0
+2023,Austrian Grand Prix,Logan Sargeant,Williams,18,13,0
+2023,Austrian Grand Prix,Esteban Ocon,Alpine F1 Team,12,14,0
+2023,Austrian Grand Prix,Valtteri Bottas,Alfa Romeo,14,15,0
+2023,Austrian Grand Prix,Oscar Piastri,McLaren,13,16,0
+2023,Austrian Grand Prix,Nyck de Vries,AlphaTauri,20,17,0
+2023,Austrian Grand Prix,Kevin Magnussen,Haas F1 Team,20,18,0
+2023,Austrian Grand Prix,Yuki Tsunoda,AlphaTauri,16,19,0
+2023,Austrian Grand Prix,Nico Hülkenberg,Haas F1 Team,8,20,0
+2023,British Grand Prix,Max Verstappen,Red Bull,1,1,1
+2023,British Grand Prix,Lando Norris,McLaren,2,2,1
+2023,British Grand Prix,Lewis Hamilton,Mercedes,7,3,1
+2023,British Grand Prix,Oscar Piastri,McLaren,3,4,0
+2023,British Grand Prix,George Russell,Mercedes,6,5,0
+2023,British Grand Prix,Sergio Pérez,Red Bull,15,6,0
+2023,British Grand Prix,Fernando Alonso,Aston Martin,9,7,0
+2023,British Grand Prix,Alexander Albon,Williams,8,8,0
+2023,British Grand Prix,Charles Leclerc,Ferrari,4,9,0
+2023,British Grand Prix,Carlos Sainz,Ferrari,5,10,0
+2023,British Grand Prix,Logan Sargeant,Williams,14,11,0
+2023,British Grand Prix,Valtteri Bottas,Alfa Romeo,20,12,0
+2023,British Grand Prix,Nico Hülkenberg,Haas F1 Team,11,13,0
+2023,British Grand Prix,Lance Stroll,Aston Martin,12,14,0
+2023,British Grand Prix,Guanyu Zhou,Alfa Romeo,17,15,0
+2023,British Grand Prix,Yuki Tsunoda,AlphaTauri,16,16,0
+2023,British Grand Prix,Nyck de Vries,AlphaTauri,18,17,0
+2023,British Grand Prix,Pierre Gasly,Alpine F1 Team,10,18,0
+2023,British Grand Prix,Kevin Magnussen,Haas F1 Team,19,19,0
+2023,British Grand Prix,Esteban Ocon,Alpine F1 Team,13,20,0
+2023,Hungarian Grand Prix,Max Verstappen,Red Bull,2,1,1
+2023,Hungarian Grand Prix,Lando Norris,McLaren,3,2,1
+2023,Hungarian Grand Prix,Sergio Pérez,Red Bull,9,3,1
+2023,Hungarian Grand Prix,Lewis Hamilton,Mercedes,1,4,0
+2023,Hungarian Grand Prix,Oscar Piastri,McLaren,4,5,0
+2023,Hungarian Grand Prix,George Russell,Mercedes,18,6,0
+2023,Hungarian Grand Prix,Charles Leclerc,Ferrari,6,7,0
+2023,Hungarian Grand Prix,Carlos Sainz,Ferrari,11,8,0
+2023,Hungarian Grand Prix,Fernando Alonso,Aston Martin,8,9,0
+2023,Hungarian Grand Prix,Lance Stroll,Aston Martin,14,10,0
+2023,Hungarian Grand Prix,Alexander Albon,Williams,16,11,0
+2023,Hungarian Grand Prix,Valtteri Bottas,Alfa Romeo,7,12,0
+2023,Hungarian Grand Prix,Daniel Ricciardo,AlphaTauri,13,13,0
+2023,Hungarian Grand Prix,Nico Hülkenberg,Haas F1 Team,10,14,0
+2023,Hungarian Grand Prix,Yuki Tsunoda,AlphaTauri,17,15,0
+2023,Hungarian Grand Prix,Guanyu Zhou,Alfa Romeo,5,16,0
+2023,Hungarian Grand Prix,Kevin Magnussen,Haas F1 Team,19,17,0
+2023,Hungarian Grand Prix,Logan Sargeant,Williams,20,18,0
+2023,Hungarian Grand Prix,Esteban Ocon,Alpine F1 Team,12,19,0
+2023,Hungarian Grand Prix,Pierre Gasly,Alpine F1 Team,15,20,0
+2023,Belgian Grand Prix,Max Verstappen,Red Bull,6,1,1
+2023,Belgian Grand Prix,Sergio Pérez,Red Bull,2,2,1
+2023,Belgian Grand Prix,Charles Leclerc,Ferrari,1,3,1
+2023,Belgian Grand Prix,Lewis Hamilton,Mercedes,3,4,0
+2023,Belgian Grand Prix,Fernando Alonso,Aston Martin,9,5,0
+2023,Belgian Grand Prix,George Russell,Mercedes,8,6,0
+2023,Belgian Grand Prix,Lando Norris,McLaren,7,7,0
+2023,Belgian Grand Prix,Esteban Ocon,Alpine F1 Team,14,8,0
+2023,Belgian Grand Prix,Lance Stroll,Aston Martin,10,9,0
+2023,Belgian Grand Prix,Yuki Tsunoda,AlphaTauri,11,10,0
+2023,Belgian Grand Prix,Pierre Gasly,Alpine F1 Team,12,11,0
+2023,Belgian Grand Prix,Valtteri Bottas,Alfa Romeo,13,12,0
+2023,Belgian Grand Prix,Guanyu Zhou,Alfa Romeo,17,13,0
+2023,Belgian Grand Prix,Alexander Albon,Williams,15,14,0
+2023,Belgian Grand Prix,Kevin Magnussen,Haas F1 Team,16,15,0
+2023,Belgian Grand Prix,Daniel Ricciardo,AlphaTauri,19,16,0
+2023,Belgian Grand Prix,Logan Sargeant,Williams,18,17,0
+2023,Belgian Grand Prix,Nico Hülkenberg,Haas F1 Team,20,18,0
+2023,Belgian Grand Prix,Carlos Sainz,Ferrari,4,19,0
+2023,Belgian Grand Prix,Oscar Piastri,McLaren,5,20,0
+2023,Dutch Grand Prix,Max Verstappen,Red Bull,1,1,1
+2023,Dutch Grand Prix,Fernando Alonso,Aston Martin,5,2,1
+2023,Dutch Grand Prix,Pierre Gasly,Alpine F1 Team,12,3,1
+2023,Dutch Grand Prix,Sergio Pérez,Red Bull,7,4,0
+2023,Dutch Grand Prix,Carlos Sainz,Ferrari,6,5,0
+2023,Dutch Grand Prix,Lewis Hamilton,Mercedes,13,6,0
+2023,Dutch Grand Prix,Lando Norris,McLaren,2,7,0
+2023,Dutch Grand Prix,Alexander Albon,Williams,4,8,0
+2023,Dutch Grand Prix,Oscar Piastri,McLaren,8,9,0
+2023,Dutch Grand Prix,Esteban Ocon,Alpine F1 Team,16,10,0
+2023,Dutch Grand Prix,Lance Stroll,Aston Martin,11,11,0
+2023,Dutch Grand Prix,Nico Hülkenberg,Haas F1 Team,14,12,0
+2023,Dutch Grand Prix,Liam Lawson,AlphaTauri,19,13,0
+2023,Dutch Grand Prix,Valtteri Bottas,Alfa Romeo,18,14,0
+2023,Dutch Grand Prix,Yuki Tsunoda,AlphaTauri,17,15,0
+2023,Dutch Grand Prix,Kevin Magnussen,Haas F1 Team,20,16,0
+2023,Dutch Grand Prix,George Russell,Mercedes,3,17,0
+2023,Dutch Grand Prix,Guanyu Zhou,Alfa Romeo,15,18,0
+2023,Dutch Grand Prix,Charles Leclerc,Ferrari,9,19,0
+2023,Dutch Grand Prix,Logan Sargeant,Williams,10,20,0
+2023,Italian Grand Prix,Max Verstappen,Red Bull,2,1,1
+2023,Italian Grand Prix,Sergio Pérez,Red Bull,5,2,1
+2023,Italian Grand Prix,Carlos Sainz,Ferrari,1,3,1
+2023,Italian Grand Prix,Charles Leclerc,Ferrari,3,4,0
+2023,Italian Grand Prix,George Russell,Mercedes,4,5,0
+2023,Italian Grand Prix,Lewis Hamilton,Mercedes,8,6,0
+2023,Italian Grand Prix,Alexander Albon,Williams,6,7,0
+2023,Italian Grand Prix,Lando Norris,McLaren,9,8,0
+2023,Italian Grand Prix,Fernando Alonso,Aston Martin,10,9,0
+2023,Italian Grand Prix,Valtteri Bottas,Alfa Romeo,14,10,0
+2023,Italian Grand Prix,Liam Lawson,AlphaTauri,12,11,0
+2023,Italian Grand Prix,Oscar Piastri,McLaren,7,12,0
+2023,Italian Grand Prix,Logan Sargeant,Williams,15,13,0
+2023,Italian Grand Prix,Guanyu Zhou,Alfa Romeo,16,14,0
+2023,Italian Grand Prix,Pierre Gasly,Alpine F1 Team,17,15,0
+2023,Italian Grand Prix,Lance Stroll,Aston Martin,20,16,0
+2023,Italian Grand Prix,Nico Hülkenberg,Haas F1 Team,13,17,0
+2023,Italian Grand Prix,Kevin Magnussen,Haas F1 Team,19,18,0
+2023,Italian Grand Prix,Esteban Ocon,Alpine F1 Team,18,19,0
+2023,Italian Grand Prix,Yuki Tsunoda,AlphaTauri,11,20,0
+2023,Singapore Grand Prix,Carlos Sainz,Ferrari,1,1,1
+2023,Singapore Grand Prix,Lando Norris,McLaren,4,2,1
+2023,Singapore Grand Prix,Lewis Hamilton,Mercedes,5,3,1
+2023,Singapore Grand Prix,Charles Leclerc,Ferrari,3,4,0
+2023,Singapore Grand Prix,Max Verstappen,Red Bull,11,5,0
+2023,Singapore Grand Prix,Pierre Gasly,Alpine F1 Team,12,6,0
+2023,Singapore Grand Prix,Oscar Piastri,McLaren,17,7,0
+2023,Singapore Grand Prix,Sergio Pérez,Red Bull,13,8,0
+2023,Singapore Grand Prix,Liam Lawson,AlphaTauri,10,9,0
+2023,Singapore Grand Prix,Kevin Magnussen,Haas F1 Team,6,10,0
+2023,Singapore Grand Prix,Alexander Albon,Williams,14,11,0
+2023,Singapore Grand Prix,Guanyu Zhou,Alfa Romeo,20,12,0
+2023,Singapore Grand Prix,Nico Hülkenberg,Haas F1 Team,9,13,0
+2023,Singapore Grand Prix,Logan Sargeant,Williams,18,14,0
+2023,Singapore Grand Prix,Fernando Alonso,Aston Martin,7,15,0
+2023,Singapore Grand Prix,George Russell,Mercedes,2,16,0
+2023,Singapore Grand Prix,Valtteri Bottas,Alfa Romeo,16,17,0
+2023,Singapore Grand Prix,Esteban Ocon,Alpine F1 Team,8,18,0
+2023,Singapore Grand Prix,Yuki Tsunoda,AlphaTauri,15,19,0
+2023,Singapore Grand Prix,Lance Stroll,Aston Martin,20,20,0
+2023,Japanese Grand Prix,Max Verstappen,Red Bull,1,1,1
+2023,Japanese Grand Prix,Lando Norris,McLaren,3,2,1
+2023,Japanese Grand Prix,Oscar Piastri,McLaren,2,3,1
+2023,Japanese Grand Prix,Charles Leclerc,Ferrari,4,4,0
+2023,Japanese Grand Prix,Lewis Hamilton,Mercedes,7,5,0
+2023,Japanese Grand Prix,Carlos Sainz,Ferrari,6,6,0
+2023,Japanese Grand Prix,George Russell,Mercedes,8,7,0
+2023,Japanese Grand Prix,Fernando Alonso,Aston Martin,10,8,0
+2023,Japanese Grand Prix,Esteban Ocon,Alpine F1 Team,14,9,0
+2023,Japanese Grand Prix,Pierre Gasly,Alpine F1 Team,12,10,0
+2023,Japanese Grand Prix,Liam Lawson,AlphaTauri,11,11,0
+2023,Japanese Grand Prix,Yuki Tsunoda,AlphaTauri,9,12,0
+2023,Japanese Grand Prix,Guanyu Zhou,Alfa Romeo,19,13,0
+2023,Japanese Grand Prix,Nico Hülkenberg,Haas F1 Team,18,14,0
+2023,Japanese Grand Prix,Kevin Magnussen,Haas F1 Team,15,15,0
+2023,Japanese Grand Prix,Alexander Albon,Williams,13,16,0
+2023,Japanese Grand Prix,Logan Sargeant,Williams,20,17,0
+2023,Japanese Grand Prix,Lance Stroll,Aston Martin,17,18,0
+2023,Japanese Grand Prix,Sergio Pérez,Red Bull,5,19,0
+2023,Japanese Grand Prix,Valtteri Bottas,Alfa Romeo,16,20,0
+2023,Qatar Grand Prix,Max Verstappen,Red Bull,1,1,1
+2023,Qatar Grand Prix,Oscar Piastri,McLaren,6,2,1
+2023,Qatar Grand Prix,Lando Norris,McLaren,10,3,1
+2023,Qatar Grand Prix,George Russell,Mercedes,2,4,0
+2023,Qatar Grand Prix,Charles Leclerc,Ferrari,5,5,0
+2023,Qatar Grand Prix,Fernando Alonso,Aston Martin,4,6,0
+2023,Qatar Grand Prix,Esteban Ocon,Alpine F1 Team,8,7,0
+2023,Qatar Grand Prix,Valtteri Bottas,Alfa Romeo,9,8,0
+2023,Qatar Grand Prix,Guanyu Zhou,Alfa Romeo,19,9,0
+2023,Qatar Grand Prix,Sergio Pérez,Red Bull,20,10,0
+2023,Qatar Grand Prix,Lance Stroll,Aston Martin,16,11,0
+2023,Qatar Grand Prix,Pierre Gasly,Alpine F1 Team,7,12,0
+2023,Qatar Grand Prix,Alexander Albon,Williams,13,13,0
+2023,Qatar Grand Prix,Kevin Magnussen,Haas F1 Team,18,14,0
+2023,Qatar Grand Prix,Yuki Tsunoda,AlphaTauri,11,15,0
+2023,Qatar Grand Prix,Nico Hülkenberg,Haas F1 Team,14,16,0
+2023,Qatar Grand Prix,Liam Lawson,AlphaTauri,17,17,0
+2023,Qatar Grand Prix,Logan Sargeant,Williams,15,18,0
+2023,Qatar Grand Prix,Lewis Hamilton,Mercedes,3,19,0
+2023,Qatar Grand Prix,Carlos Sainz,Ferrari,12,20,0
+2023,United States Grand Prix,Max Verstappen,Red Bull,6,1,1
+2023,United States Grand Prix,Lando Norris,McLaren,2,2,1
+2023,United States Grand Prix,Carlos Sainz,Ferrari,4,3,1
+2023,United States Grand Prix,Sergio Pérez,Red Bull,9,4,0
+2023,United States Grand Prix,George Russell,Mercedes,5,5,0
+2023,United States Grand Prix,Pierre Gasly,Alpine F1 Team,7,6,0
+2023,United States Grand Prix,Lance Stroll,Aston Martin,20,7,0
+2023,United States Grand Prix,Yuki Tsunoda,AlphaTauri,11,8,0
+2023,United States Grand Prix,Alexander Albon,Williams,15,9,0
+2023,United States Grand Prix,Logan Sargeant,Williams,16,10,0
+2023,United States Grand Prix,Nico Hülkenberg,Haas F1 Team,20,11,0
+2023,United States Grand Prix,Valtteri Bottas,Alfa Romeo,13,12,0
+2023,United States Grand Prix,Guanyu Zhou,Alfa Romeo,12,13,0
+2023,United States Grand Prix,Kevin Magnussen,Haas F1 Team,20,14,0
+2023,United States Grand Prix,Daniel Ricciardo,AlphaTauri,14,15,0
+2023,United States Grand Prix,Fernando Alonso,Aston Martin,20,16,0
+2023,United States Grand Prix,Oscar Piastri,McLaren,10,17,0
+2023,United States Grand Prix,Esteban Ocon,Alpine F1 Team,8,18,0
+2023,United States Grand Prix,Lewis Hamilton,Mercedes,3,19,0
+2023,United States Grand Prix,Charles Leclerc,Ferrari,1,20,0
+2023,Mexico City Grand Prix,Max Verstappen,Red Bull,3,1,1
+2023,Mexico City Grand Prix,Lewis Hamilton,Mercedes,6,2,1
+2023,Mexico City Grand Prix,Charles Leclerc,Ferrari,1,3,1
+2023,Mexico City Grand Prix,Carlos Sainz,Ferrari,2,4,0
+2023,Mexico City Grand Prix,Lando Norris,McLaren,17,5,0
+2023,Mexico City Grand Prix,George Russell,Mercedes,8,6,0
+2023,Mexico City Grand Prix,Daniel Ricciardo,AlphaTauri,4,7,0
+2023,Mexico City Grand Prix,Oscar Piastri,McLaren,7,8,0
+2023,Mexico City Grand Prix,Alexander Albon,Williams,14,9,0
+2023,Mexico City Grand Prix,Esteban Ocon,Alpine F1 Team,15,10,0
+2023,Mexico City Grand Prix,Pierre Gasly,Alpine F1 Team,11,11,0
+2023,Mexico City Grand Prix,Yuki Tsunoda,AlphaTauri,18,12,0
+2023,Mexico City Grand Prix,Nico Hülkenberg,Haas F1 Team,12,13,0
+2023,Mexico City Grand Prix,Guanyu Zhou,Alfa Romeo,10,14,0
+2023,Mexico City Grand Prix,Valtteri Bottas,Alfa Romeo,9,15,0
+2023,Mexico City Grand Prix,Logan Sargeant,Williams,19,16,0
+2023,Mexico City Grand Prix,Lance Stroll,Aston Martin,20,17,0
+2023,Mexico City Grand Prix,Fernando Alonso,Aston Martin,13,18,0
+2023,Mexico City Grand Prix,Kevin Magnussen,Haas F1 Team,16,19,0
+2023,Mexico City Grand Prix,Sergio Pérez,Red Bull,5,20,0
+2023,São Paulo Grand Prix,Max Verstappen,Red Bull,1,1,1
+2023,São Paulo Grand Prix,Lando Norris,McLaren,6,2,1
+2023,São Paulo Grand Prix,Fernando Alonso,Aston Martin,4,3,1
+2023,São Paulo Grand Prix,Sergio Pérez,Red Bull,9,4,0
+2023,São Paulo Grand Prix,Lance Stroll,Aston Martin,3,5,0
+2023,São Paulo Grand Prix,Carlos Sainz,Ferrari,7,6,0
+2023,São Paulo Grand Prix,Pierre Gasly,Alpine F1 Team,15,7,0
+2023,São Paulo Grand Prix,Lewis Hamilton,Mercedes,5,8,0
+2023,São Paulo Grand Prix,Yuki Tsunoda,AlphaTauri,16,9,0
+2023,São Paulo Grand Prix,Esteban Ocon,Alpine F1 Team,14,10,0
+2023,São Paulo Grand Prix,Logan Sargeant,Williams,19,11,0
+2023,São Paulo Grand Prix,Nico Hülkenberg,Haas F1 Team,11,12,0
+2023,São Paulo Grand Prix,Daniel Ricciardo,AlphaTauri,17,13,0
+2023,São Paulo Grand Prix,Oscar Piastri,McLaren,10,14,0
+2023,São Paulo Grand Prix,George Russell,Mercedes,8,15,0
+2023,São Paulo Grand Prix,Valtteri Bottas,Alfa Romeo,18,16,0
+2023,São Paulo Grand Prix,Guanyu Zhou,Alfa Romeo,20,17,0
+2023,São Paulo Grand Prix,Kevin Magnussen,Haas F1 Team,12,18,0
+2023,São Paulo Grand Prix,Alexander Albon,Williams,13,19,0
+2023,São Paulo Grand Prix,Charles Leclerc,Ferrari,20,20,0
+2023,Las Vegas Grand Prix,Max Verstappen,Red Bull,2,1,1
+2023,Las Vegas Grand Prix,Charles Leclerc,Ferrari,1,2,1
+2023,Las Vegas Grand Prix,Sergio Pérez,Red Bull,11,3,1
+2023,Las Vegas Grand Prix,Esteban Ocon,Alpine F1 Team,16,4,0
+2023,Las Vegas Grand Prix,Lance Stroll,Aston Martin,19,5,0
+2023,Las Vegas Grand Prix,Carlos Sainz,Ferrari,12,6,0
+2023,Las Vegas Grand Prix,Lewis Hamilton,Mercedes,10,7,0
+2023,Las Vegas Grand Prix,George Russell,Mercedes,3,8,0
+2023,Las Vegas Grand Prix,Fernando Alonso,Aston Martin,9,9,0
+2023,Las Vegas Grand Prix,Oscar Piastri,McLaren,18,10,0
+2023,Las Vegas Grand Prix,Pierre Gasly,Alpine F1 Team,4,11,0
+2023,Las Vegas Grand Prix,Alexander Albon,Williams,5,12,0
+2023,Las Vegas Grand Prix,Kevin Magnussen,Haas F1 Team,8,13,0
+2023,Las Vegas Grand Prix,Daniel Ricciardo,AlphaTauri,14,14,0
+2023,Las Vegas Grand Prix,Guanyu Zhou,Alfa Romeo,17,15,0
+2023,Las Vegas Grand Prix,Logan Sargeant,Williams,6,16,0
+2023,Las Vegas Grand Prix,Valtteri Bottas,Alfa Romeo,7,17,0
+2023,Las Vegas Grand Prix,Yuki Tsunoda,AlphaTauri,20,18,0
+2023,Las Vegas Grand Prix,Nico Hülkenberg,Haas F1 Team,13,19,0
+2023,Las Vegas Grand Prix,Lando Norris,McLaren,15,20,0
+2023,Abu Dhabi Grand Prix,Max Verstappen,Red Bull,1,1,1
+2023,Abu Dhabi Grand Prix,Charles Leclerc,Ferrari,2,2,1
+2023,Abu Dhabi Grand Prix,George Russell,Mercedes,4,3,1
+2023,Abu Dhabi Grand Prix,Sergio Pérez,Red Bull,9,4,0
+2023,Abu Dhabi Grand Prix,Lando Norris,McLaren,5,5,0
+2023,Abu Dhabi Grand Prix,Oscar Piastri,McLaren,3,6,0
+2023,Abu Dhabi Grand Prix,Fernando Alonso,Aston Martin,7,7,0
+2023,Abu Dhabi Grand Prix,Yuki Tsunoda,AlphaTauri,6,8,0
+2023,Abu Dhabi Grand Prix,Lewis Hamilton,Mercedes,11,9,0
+2023,Abu Dhabi Grand Prix,Lance Stroll,Aston Martin,13,10,0
+2023,Abu Dhabi Grand Prix,Daniel Ricciardo,AlphaTauri,15,11,0
+2023,Abu Dhabi Grand Prix,Esteban Ocon,Alpine F1 Team,12,12,0
+2023,Abu Dhabi Grand Prix,Pierre Gasly,Alpine F1 Team,10,13,0
+2023,Abu Dhabi Grand Prix,Alexander Albon,Williams,14,14,0
+2023,Abu Dhabi Grand Prix,Nico Hülkenberg,Haas F1 Team,8,15,0
+2023,Abu Dhabi Grand Prix,Logan Sargeant,Williams,20,16,0
+2023,Abu Dhabi Grand Prix,Guanyu Zhou,Alfa Romeo,19,17,0
+2023,Abu Dhabi Grand Prix,Carlos Sainz,Ferrari,16,18,0
+2023,Abu Dhabi Grand Prix,Valtteri Bottas,Alfa Romeo,18,19,0
+2023,Abu Dhabi Grand Prix,Kevin Magnussen,Haas F1 Team,17,20,0
+2024,Bahrain Grand Prix,Max Verstappen,Red Bull,1,1,1
+2024,Bahrain Grand Prix,Sergio Pérez,Red Bull,5,2,1
+2024,Bahrain Grand Prix,Carlos Sainz,Ferrari,4,3,1
+2024,Bahrain Grand Prix,Charles Leclerc,Ferrari,2,4,0
+2024,Bahrain Grand Prix,George Russell,Mercedes,3,5,0
+2024,Bahrain Grand Prix,Lando Norris,McLaren,7,6,0
+2024,Bahrain Grand Prix,Lewis Hamilton,Mercedes,9,7,0
+2024,Bahrain Grand Prix,Oscar Piastri,McLaren,8,8,0
+2024,Bahrain Grand Prix,Fernando Alonso,Aston Martin,6,9,0
+2024,Bahrain Grand Prix,Lance Stroll,Aston Martin,12,10,0
+2024,Bahrain Grand Prix,Guanyu Zhou,Sauber,17,11,0
+2024,Bahrain Grand Prix,Kevin Magnussen,Haas F1 Team,15,12,0
+2024,Bahrain Grand Prix,Daniel Ricciardo,RB F1 Team,14,13,0
+2024,Bahrain Grand Prix,Yuki Tsunoda,RB F1 Team,11,14,0
+2024,Bahrain Grand Prix,Alexander Albon,Williams,13,15,0
+2024,Bahrain Grand Prix,Nico Hülkenberg,Haas F1 Team,10,16,0
+2024,Bahrain Grand Prix,Esteban Ocon,Alpine F1 Team,19,17,0
+2024,Bahrain Grand Prix,Pierre Gasly,Alpine F1 Team,20,18,0
+2024,Bahrain Grand Prix,Valtteri Bottas,Sauber,16,19,0
+2024,Bahrain Grand Prix,Logan Sargeant,Williams,18,20,0
+2024,Saudi Arabian Grand Prix,Max Verstappen,Red Bull,1,1,1
+2024,Saudi Arabian Grand Prix,Sergio Pérez,Red Bull,3,2,1
+2024,Saudi Arabian Grand Prix,Charles Leclerc,Ferrari,2,3,1
+2024,Saudi Arabian Grand Prix,Oscar Piastri,McLaren,5,4,0
+2024,Saudi Arabian Grand Prix,Fernando Alonso,Aston Martin,4,5,0
+2024,Saudi Arabian Grand Prix,George Russell,Mercedes,7,6,0
+2024,Saudi Arabian Grand Prix,Oliver Bearman,Ferrari,11,7,0
+2024,Saudi Arabian Grand Prix,Lando Norris,McLaren,6,8,0
+2024,Saudi Arabian Grand Prix,Lewis Hamilton,Mercedes,8,9,0
+2024,Saudi Arabian Grand Prix,Nico Hülkenberg,Haas F1 Team,15,10,0
+2024,Saudi Arabian Grand Prix,Alexander Albon,Williams,12,11,0
+2024,Saudi Arabian Grand Prix,Kevin Magnussen,Haas F1 Team,13,12,0
+2024,Saudi Arabian Grand Prix,Esteban Ocon,Alpine F1 Team,17,13,0
+2024,Saudi Arabian Grand Prix,Logan Sargeant,Williams,19,14,0
+2024,Saudi Arabian Grand Prix,Yuki Tsunoda,RB F1 Team,9,15,0
+2024,Saudi Arabian Grand Prix,Daniel Ricciardo,RB F1 Team,14,16,0
+2024,Saudi Arabian Grand Prix,Valtteri Bottas,Sauber,16,17,0
+2024,Saudi Arabian Grand Prix,Guanyu Zhou,Sauber,20,18,0
+2024,Saudi Arabian Grand Prix,Lance Stroll,Aston Martin,10,19,0
+2024,Saudi Arabian Grand Prix,Pierre Gasly,Alpine F1 Team,18,20,0
+2024,Australian Grand Prix,Carlos Sainz,Ferrari,2,1,1
+2024,Australian Grand Prix,Charles Leclerc,Ferrari,4,2,1
+2024,Australian Grand Prix,Lando Norris,McLaren,3,3,1
+2024,Australian Grand Prix,Oscar Piastri,McLaren,5,4,0
+2024,Australian Grand Prix,Sergio Pérez,Red Bull,6,5,0
+2024,Australian Grand Prix,Lance Stroll,Aston Martin,9,6,0
+2024,Australian Grand Prix,Yuki Tsunoda,RB F1 Team,8,7,0
+2024,Australian Grand Prix,Fernando Alonso,Aston Martin,10,8,0
+2024,Australian Grand Prix,Nico Hülkenberg,Haas F1 Team,16,9,0
+2024,Australian Grand Prix,Kevin Magnussen,Haas F1 Team,14,10,0
+2024,Australian Grand Prix,Alexander Albon,Williams,12,11,0
+2024,Australian Grand Prix,Daniel Ricciardo,RB F1 Team,18,12,0
+2024,Australian Grand Prix,Pierre Gasly,Alpine F1 Team,17,13,0
+2024,Australian Grand Prix,Valtteri Bottas,Sauber,13,14,0
+2024,Australian Grand Prix,Guanyu Zhou,Sauber,19,15,0
+2024,Australian Grand Prix,Esteban Ocon,Alpine F1 Team,15,16,0
+2024,Australian Grand Prix,George Russell,Mercedes,7,17,0
+2024,Australian Grand Prix,Lewis Hamilton,Mercedes,11,18,0
+2024,Australian Grand Prix,Max Verstappen,Red Bull,1,19,0
+2024,Japanese Grand Prix,Max Verstappen,Red Bull,1,1,1
+2024,Japanese Grand Prix,Sergio Pérez,Red Bull,2,2,1
+2024,Japanese Grand Prix,Carlos Sainz,Ferrari,4,3,1
+2024,Japanese Grand Prix,Charles Leclerc,Ferrari,8,4,0
+2024,Japanese Grand Prix,Lando Norris,McLaren,3,5,0
+2024,Japanese Grand Prix,Fernando Alonso,Aston Martin,5,6,0
+2024,Japanese Grand Prix,George Russell,Mercedes,9,7,0
+2024,Japanese Grand Prix,Oscar Piastri,McLaren,6,8,0
+2024,Japanese Grand Prix,Lewis Hamilton,Mercedes,7,9,0
+2024,Japanese Grand Prix,Yuki Tsunoda,RB F1 Team,10,10,0
+2024,Japanese Grand Prix,Nico Hülkenberg,Haas F1 Team,12,11,0
+2024,Japanese Grand Prix,Lance Stroll,Aston Martin,16,12,0
+2024,Japanese Grand Prix,Kevin Magnussen,Haas F1 Team,18,13,0
+2024,Japanese Grand Prix,Valtteri Bottas,Sauber,13,14,0
+2024,Japanese Grand Prix,Esteban Ocon,Alpine F1 Team,15,15,0
+2024,Japanese Grand Prix,Pierre Gasly,Alpine F1 Team,17,16,0
+2024,Japanese Grand Prix,Logan Sargeant,Williams,19,17,0
+2024,Japanese Grand Prix,Guanyu Zhou,Sauber,20,18,0
+2024,Japanese Grand Prix,Daniel Ricciardo,RB F1 Team,11,19,0
+2024,Japanese Grand Prix,Alexander Albon,Williams,14,20,0
+2024,Chinese Grand Prix,Max Verstappen,Red Bull,1,1,1
+2024,Chinese Grand Prix,Lando Norris,McLaren,4,2,1
+2024,Chinese Grand Prix,Sergio Pérez,Red Bull,2,3,1
+2024,Chinese Grand Prix,Charles Leclerc,Ferrari,6,4,0
+2024,Chinese Grand Prix,Carlos Sainz,Ferrari,7,5,0
+2024,Chinese Grand Prix,George Russell,Mercedes,8,6,0
+2024,Chinese Grand Prix,Fernando Alonso,Aston Martin,3,7,0
+2024,Chinese Grand Prix,Oscar Piastri,McLaren,5,8,0
+2024,Chinese Grand Prix,Lewis Hamilton,Mercedes,18,9,0
+2024,Chinese Grand Prix,Nico Hülkenberg,Haas F1 Team,9,10,0
+2024,Chinese Grand Prix,Esteban Ocon,Alpine F1 Team,13,11,0
+2024,Chinese Grand Prix,Alexander Albon,Williams,14,12,0
+2024,Chinese Grand Prix,Pierre Gasly,Alpine F1 Team,15,13,0
+2024,Chinese Grand Prix,Guanyu Zhou,Sauber,16,14,0
+2024,Chinese Grand Prix,Lance Stroll,Aston Martin,11,15,0
+2024,Chinese Grand Prix,Kevin Magnussen,Haas F1 Team,17,16,0
+2024,Chinese Grand Prix,Logan Sargeant,Williams,20,17,0
+2024,Chinese Grand Prix,Daniel Ricciardo,RB F1 Team,12,18,0
+2024,Chinese Grand Prix,Yuki Tsunoda,RB F1 Team,19,19,0
+2024,Chinese Grand Prix,Valtteri Bottas,Sauber,10,20,0
+2024,Miami Grand Prix,Lando Norris,McLaren,5,1,1
+2024,Miami Grand Prix,Max Verstappen,Red Bull,1,2,1
+2024,Miami Grand Prix,Charles Leclerc,Ferrari,2,3,1
+2024,Miami Grand Prix,Sergio Pérez,Red Bull,4,4,0
+2024,Miami Grand Prix,Carlos Sainz,Ferrari,3,5,0
+2024,Miami Grand Prix,Lewis Hamilton,Mercedes,8,6,0
+2024,Miami Grand Prix,Yuki Tsunoda,RB F1 Team,10,7,0
+2024,Miami Grand Prix,George Russell,Mercedes,7,8,0
+2024,Miami Grand Prix,Fernando Alonso,Aston Martin,15,9,0
+2024,Miami Grand Prix,Esteban Ocon,Alpine F1 Team,13,10,0
+2024,Miami Grand Prix,Nico Hülkenberg,Haas F1 Team,9,11,0
+2024,Miami Grand Prix,Pierre Gasly,Alpine F1 Team,12,12,0
+2024,Miami Grand Prix,Oscar Piastri,McLaren,6,13,0
+2024,Miami Grand Prix,Guanyu Zhou,Sauber,19,14,0
+2024,Miami Grand Prix,Daniel Ricciardo,RB F1 Team,20,15,0
+2024,Miami Grand Prix,Valtteri Bottas,Sauber,16,16,0
+2024,Miami Grand Prix,Lance Stroll,Aston Martin,11,17,0
+2024,Miami Grand Prix,Alexander Albon,Williams,14,18,0
+2024,Miami Grand Prix,Kevin Magnussen,Haas F1 Team,18,19,0
+2024,Miami Grand Prix,Logan Sargeant,Williams,17,20,0
+2024,Emilia Romagna Grand Prix,Max Verstappen,Red Bull,1,1,1
+2024,Emilia Romagna Grand Prix,Lando Norris,McLaren,2,2,1
+2024,Emilia Romagna Grand Prix,Charles Leclerc,Ferrari,3,3,1
+2024,Emilia Romagna Grand Prix,Oscar Piastri,McLaren,5,4,0
+2024,Emilia Romagna Grand Prix,Carlos Sainz,Ferrari,4,5,0
+2024,Emilia Romagna Grand Prix,Lewis Hamilton,Mercedes,8,6,0
+2024,Emilia Romagna Grand Prix,George Russell,Mercedes,6,7,0
+2024,Emilia Romagna Grand Prix,Sergio Pérez,Red Bull,11,8,0
+2024,Emilia Romagna Grand Prix,Lance Stroll,Aston Martin,13,9,0
+2024,Emilia Romagna Grand Prix,Yuki Tsunoda,RB F1 Team,7,10,0
+2024,Emilia Romagna Grand Prix,Nico Hülkenberg,Haas F1 Team,10,11,0
+2024,Emilia Romagna Grand Prix,Kevin Magnussen,Haas F1 Team,18,12,0
+2024,Emilia Romagna Grand Prix,Daniel Ricciardo,RB F1 Team,9,13,0
+2024,Emilia Romagna Grand Prix,Esteban Ocon,Alpine F1 Team,12,14,0
+2024,Emilia Romagna Grand Prix,Guanyu Zhou,Sauber,17,15,0
+2024,Emilia Romagna Grand Prix,Pierre Gasly,Alpine F1 Team,15,16,0
+2024,Emilia Romagna Grand Prix,Logan Sargeant,Williams,19,17,0
+2024,Emilia Romagna Grand Prix,Valtteri Bottas,Sauber,16,18,0
+2024,Emilia Romagna Grand Prix,Fernando Alonso,Aston Martin,20,19,0
+2024,Emilia Romagna Grand Prix,Alexander Albon,Williams,14,20,0
+2024,Monaco Grand Prix,Charles Leclerc,Ferrari,1,1,1
+2024,Monaco Grand Prix,Oscar Piastri,McLaren,2,2,1
+2024,Monaco Grand Prix,Carlos Sainz,Ferrari,3,3,1
+2024,Monaco Grand Prix,Lando Norris,McLaren,4,4,0
+2024,Monaco Grand Prix,George Russell,Mercedes,5,5,0
+2024,Monaco Grand Prix,Max Verstappen,Red Bull,6,6,0
+2024,Monaco Grand Prix,Lewis Hamilton,Mercedes,7,7,0
+2024,Monaco Grand Prix,Yuki Tsunoda,RB F1 Team,8,8,0
+2024,Monaco Grand Prix,Alexander Albon,Williams,9,9,0
+2024,Monaco Grand Prix,Pierre Gasly,Alpine F1 Team,10,10,0
+2024,Monaco Grand Prix,Fernando Alonso,Aston Martin,14,11,0
+2024,Monaco Grand Prix,Daniel Ricciardo,RB F1 Team,12,12,0
+2024,Monaco Grand Prix,Valtteri Bottas,Sauber,17,13,0
+2024,Monaco Grand Prix,Lance Stroll,Aston Martin,13,14,0
+2024,Monaco Grand Prix,Logan Sargeant,Williams,15,15,0
+2024,Monaco Grand Prix,Guanyu Zhou,Sauber,18,16,0
+2024,Monaco Grand Prix,Esteban Ocon,Alpine F1 Team,11,17,0
+2024,Monaco Grand Prix,Sergio Pérez,Red Bull,16,18,0
+2024,Monaco Grand Prix,Nico Hülkenberg,Haas F1 Team,19,19,0
+2024,Monaco Grand Prix,Kevin Magnussen,Haas F1 Team,20,20,0
+2024,Canadian Grand Prix,Max Verstappen,Red Bull,2,1,1
+2024,Canadian Grand Prix,Lando Norris,McLaren,3,2,1
+2024,Canadian Grand Prix,George Russell,Mercedes,1,3,1
+2024,Canadian Grand Prix,Lewis Hamilton,Mercedes,7,4,0
+2024,Canadian Grand Prix,Oscar Piastri,McLaren,4,5,0
+2024,Canadian Grand Prix,Fernando Alonso,Aston Martin,6,6,0
+2024,Canadian Grand Prix,Lance Stroll,Aston Martin,9,7,0
+2024,Canadian Grand Prix,Daniel Ricciardo,RB F1 Team,5,8,0
+2024,Canadian Grand Prix,Pierre Gasly,Alpine F1 Team,15,9,0
+2024,Canadian Grand Prix,Esteban Ocon,Alpine F1 Team,18,10,0
+2024,Canadian Grand Prix,Nico Hülkenberg,Haas F1 Team,17,11,0
+2024,Canadian Grand Prix,Kevin Magnussen,Haas F1 Team,14,12,0
+2024,Canadian Grand Prix,Valtteri Bottas,Sauber,20,13,0
+2024,Canadian Grand Prix,Yuki Tsunoda,RB F1 Team,8,14,0
+2024,Canadian Grand Prix,Guanyu Zhou,Sauber,20,15,0
+2024,Canadian Grand Prix,Carlos Sainz,Ferrari,12,16,0
+2024,Canadian Grand Prix,Alexander Albon,Williams,10,17,0
+2024,Canadian Grand Prix,Sergio Pérez,Red Bull,16,18,0
+2024,Canadian Grand Prix,Charles Leclerc,Ferrari,11,19,0
+2024,Canadian Grand Prix,Logan Sargeant,Williams,13,20,0
+2024,Spanish Grand Prix,Max Verstappen,Red Bull,2,1,1
+2024,Spanish Grand Prix,Lando Norris,McLaren,1,2,1
+2024,Spanish Grand Prix,Lewis Hamilton,Mercedes,3,3,1
+2024,Spanish Grand Prix,George Russell,Mercedes,4,4,0
+2024,Spanish Grand Prix,Charles Leclerc,Ferrari,5,5,0
+2024,Spanish Grand Prix,Carlos Sainz,Ferrari,6,6,0
+2024,Spanish Grand Prix,Oscar Piastri,McLaren,9,7,0
+2024,Spanish Grand Prix,Sergio Pérez,Red Bull,11,8,0
+2024,Spanish Grand Prix,Pierre Gasly,Alpine F1 Team,7,9,0
+2024,Spanish Grand Prix,Esteban Ocon,Alpine F1 Team,8,10,0
+2024,Spanish Grand Prix,Nico Hülkenberg,Haas F1 Team,13,11,0
+2024,Spanish Grand Prix,Fernando Alonso,Aston Martin,10,12,0
+2024,Spanish Grand Prix,Guanyu Zhou,Sauber,15,13,0
+2024,Spanish Grand Prix,Lance Stroll,Aston Martin,14,14,0
+2024,Spanish Grand Prix,Daniel Ricciardo,RB F1 Team,18,15,0
+2024,Spanish Grand Prix,Valtteri Bottas,Sauber,12,16,0
+2024,Spanish Grand Prix,Kevin Magnussen,Haas F1 Team,16,17,0
+2024,Spanish Grand Prix,Alexander Albon,Williams,20,18,0
+2024,Spanish Grand Prix,Yuki Tsunoda,RB F1 Team,17,19,0
+2024,Spanish Grand Prix,Logan Sargeant,Williams,19,20,0
+2024,Austrian Grand Prix,George Russell,Mercedes,3,1,1
+2024,Austrian Grand Prix,Oscar Piastri,McLaren,7,2,1
+2024,Austrian Grand Prix,Carlos Sainz,Ferrari,4,3,1
+2024,Austrian Grand Prix,Lewis Hamilton,Mercedes,5,4,0
+2024,Austrian Grand Prix,Max Verstappen,Red Bull,1,5,0
+2024,Austrian Grand Prix,Nico Hülkenberg,Haas F1 Team,9,6,0
+2024,Austrian Grand Prix,Sergio Pérez,Red Bull,8,7,0
+2024,Austrian Grand Prix,Kevin Magnussen,Haas F1 Team,12,8,0
+2024,Austrian Grand Prix,Daniel Ricciardo,RB F1 Team,11,9,0
+2024,Austrian Grand Prix,Pierre Gasly,Alpine F1 Team,13,10,0
+2024,Austrian Grand Prix,Charles Leclerc,Ferrari,6,11,0
+2024,Austrian Grand Prix,Esteban Ocon,Alpine F1 Team,10,12,0
+2024,Austrian Grand Prix,Lance Stroll,Aston Martin,17,13,0
+2024,Austrian Grand Prix,Yuki Tsunoda,RB F1 Team,14,14,0
+2024,Austrian Grand Prix,Alexander Albon,Williams,16,15,0
+2024,Austrian Grand Prix,Valtteri Bottas,Sauber,18,16,0
+2024,Austrian Grand Prix,Guanyu Zhou,Sauber,20,17,0
+2024,Austrian Grand Prix,Fernando Alonso,Aston Martin,15,18,0
+2024,Austrian Grand Prix,Logan Sargeant,Williams,19,19,0
+2024,Austrian Grand Prix,Lando Norris,McLaren,2,20,0
+2024,British Grand Prix,Lewis Hamilton,Mercedes,2,1,1
+2024,British Grand Prix,Max Verstappen,Red Bull,4,2,1
+2024,British Grand Prix,Lando Norris,McLaren,3,3,1
+2024,British Grand Prix,Oscar Piastri,McLaren,5,4,0
+2024,British Grand Prix,Carlos Sainz,Ferrari,7,5,0
+2024,British Grand Prix,Nico Hülkenberg,Haas F1 Team,6,6,0
+2024,British Grand Prix,Lance Stroll,Aston Martin,8,7,0
+2024,British Grand Prix,Fernando Alonso,Aston Martin,10,8,0
+2024,British Grand Prix,Alexander Albon,Williams,9,9,0
+2024,British Grand Prix,Yuki Tsunoda,RB F1 Team,13,10,0
+2024,British Grand Prix,Logan Sargeant,Williams,12,11,0
+2024,British Grand Prix,Kevin Magnussen,Haas F1 Team,17,12,0
+2024,British Grand Prix,Daniel Ricciardo,RB F1 Team,15,13,0
+2024,British Grand Prix,Charles Leclerc,Ferrari,11,14,0
+2024,British Grand Prix,Valtteri Bottas,Sauber,16,15,0
+2024,British Grand Prix,Esteban Ocon,Alpine F1 Team,18,16,0
+2024,British Grand Prix,Sergio Pérez,Red Bull,20,17,0
+2024,British Grand Prix,Guanyu Zhou,Sauber,14,18,0
+2024,British Grand Prix,George Russell,Mercedes,1,19,0
+2024,British Grand Prix,Pierre Gasly,Alpine F1 Team,19,20,0
+2024,Hungarian Grand Prix,Oscar Piastri,McLaren,2,1,1
+2024,Hungarian Grand Prix,Lando Norris,McLaren,1,2,1
+2024,Hungarian Grand Prix,Lewis Hamilton,Mercedes,5,3,1
+2024,Hungarian Grand Prix,Charles Leclerc,Ferrari,6,4,0
+2024,Hungarian Grand Prix,Max Verstappen,Red Bull,3,5,0
+2024,Hungarian Grand Prix,Carlos Sainz,Ferrari,4,6,0
+2024,Hungarian Grand Prix,Sergio Pérez,Red Bull,16,7,0
+2024,Hungarian Grand Prix,George Russell,Mercedes,17,8,0
+2024,Hungarian Grand Prix,Yuki Tsunoda,RB F1 Team,10,9,0
+2024,Hungarian Grand Prix,Lance Stroll,Aston Martin,8,10,0
+2024,Hungarian Grand Prix,Fernando Alonso,Aston Martin,7,11,0
+2024,Hungarian Grand Prix,Daniel Ricciardo,RB F1 Team,9,12,0
+2024,Hungarian Grand Prix,Nico Hülkenberg,Haas F1 Team,11,13,0
+2024,Hungarian Grand Prix,Alexander Albon,Williams,13,14,0
+2024,Hungarian Grand Prix,Kevin Magnussen,Haas F1 Team,15,15,0
+2024,Hungarian Grand Prix,Valtteri Bottas,Sauber,12,16,0
+2024,Hungarian Grand Prix,Logan Sargeant,Williams,14,17,0
+2024,Hungarian Grand Prix,Esteban Ocon,Alpine F1 Team,19,18,0
+2024,Hungarian Grand Prix,Guanyu Zhou,Sauber,18,19,0
+2024,Hungarian Grand Prix,Pierre Gasly,Alpine F1 Team,20,20,0
+2024,Belgian Grand Prix,Lewis Hamilton,Mercedes,3,1,1
+2024,Belgian Grand Prix,Oscar Piastri,McLaren,5,2,1
+2024,Belgian Grand Prix,Charles Leclerc,Ferrari,1,3,1
+2024,Belgian Grand Prix,Max Verstappen,Red Bull,11,4,0
+2024,Belgian Grand Prix,Lando Norris,McLaren,4,5,0
+2024,Belgian Grand Prix,Carlos Sainz,Ferrari,7,6,0
+2024,Belgian Grand Prix,Sergio Pérez,Red Bull,2,7,0
+2024,Belgian Grand Prix,Fernando Alonso,Aston Martin,8,8,0
+2024,Belgian Grand Prix,Esteban Ocon,Alpine F1 Team,9,9,0
+2024,Belgian Grand Prix,Daniel Ricciardo,RB F1 Team,13,10,0
+2024,Belgian Grand Prix,Lance Stroll,Aston Martin,15,11,0
+2024,Belgian Grand Prix,Alexander Albon,Williams,10,12,0
+2024,Belgian Grand Prix,Pierre Gasly,Alpine F1 Team,12,13,0
+2024,Belgian Grand Prix,Kevin Magnussen,Haas F1 Team,17,14,0
+2024,Belgian Grand Prix,Valtteri Bottas,Sauber,14,15,0
+2024,Belgian Grand Prix,Yuki Tsunoda,RB F1 Team,20,16,0
+2024,Belgian Grand Prix,Logan Sargeant,Williams,18,17,0
+2024,Belgian Grand Prix,Nico Hülkenberg,Haas F1 Team,16,18,0
+2024,Belgian Grand Prix,Guanyu Zhou,Sauber,19,19,0
+2024,Belgian Grand Prix,George Russell,Mercedes,6,20,0
+2024,Dutch Grand Prix,Lando Norris,McLaren,1,1,1
+2024,Dutch Grand Prix,Max Verstappen,Red Bull,2,2,1
+2024,Dutch Grand Prix,Charles Leclerc,Ferrari,6,3,1
+2024,Dutch Grand Prix,Oscar Piastri,McLaren,3,4,0
+2024,Dutch Grand Prix,Carlos Sainz,Ferrari,10,5,0
+2024,Dutch Grand Prix,Sergio Pérez,Red Bull,5,6,0
+2024,Dutch Grand Prix,George Russell,Mercedes,4,7,0
+2024,Dutch Grand Prix,Lewis Hamilton,Mercedes,14,8,0
+2024,Dutch Grand Prix,Pierre Gasly,Alpine F1 Team,9,9,0
+2024,Dutch Grand Prix,Fernando Alonso,Aston Martin,7,10,0
+2024,Dutch Grand Prix,Nico Hülkenberg,Haas F1 Team,12,11,0
+2024,Dutch Grand Prix,Daniel Ricciardo,RB F1 Team,13,12,0
+2024,Dutch Grand Prix,Lance Stroll,Aston Martin,8,13,0
+2024,Dutch Grand Prix,Alexander Albon,Williams,19,14,0
+2024,Dutch Grand Prix,Esteban Ocon,Alpine F1 Team,15,15,0
+2024,Dutch Grand Prix,Logan Sargeant,Williams,18,16,0
+2024,Dutch Grand Prix,Yuki Tsunoda,RB F1 Team,11,17,0
+2024,Dutch Grand Prix,Kevin Magnussen,Haas F1 Team,20,18,0
+2024,Dutch Grand Prix,Valtteri Bottas,Sauber,16,19,0
+2024,Dutch Grand Prix,Guanyu Zhou,Sauber,17,20,0
+2024,Italian Grand Prix,Charles Leclerc,Ferrari,4,1,1
+2024,Italian Grand Prix,Oscar Piastri,McLaren,2,2,1
+2024,Italian Grand Prix,Lando Norris,McLaren,1,3,1
+2024,Italian Grand Prix,Carlos Sainz,Ferrari,5,4,0
+2024,Italian Grand Prix,Lewis Hamilton,Mercedes,6,5,0
+2024,Italian Grand Prix,Max Verstappen,Red Bull,7,6,0
+2024,Italian Grand Prix,George Russell,Mercedes,3,7,0
+2024,Italian Grand Prix,Sergio Pérez,Red Bull,8,8,0
+2024,Italian Grand Prix,Alexander Albon,Williams,9,9,0
+2024,Italian Grand Prix,Kevin Magnussen,Haas F1 Team,13,10,0
+2024,Italian Grand Prix,Fernando Alonso,Aston Martin,11,11,0
+2024,Italian Grand Prix,Franco Colapinto,Williams,18,12,0
+2024,Italian Grand Prix,Daniel Ricciardo,RB F1 Team,12,13,0
+2024,Italian Grand Prix,Esteban Ocon,Alpine F1 Team,15,14,0
+2024,Italian Grand Prix,Pierre Gasly,Alpine F1 Team,14,15,0
+2024,Italian Grand Prix,Valtteri Bottas,Sauber,19,16,0
+2024,Italian Grand Prix,Nico Hülkenberg,Haas F1 Team,10,17,0
+2024,Italian Grand Prix,Guanyu Zhou,Sauber,20,18,0
+2024,Italian Grand Prix,Lance Stroll,Aston Martin,17,19,0
+2024,Italian Grand Prix,Yuki Tsunoda,RB F1 Team,16,20,0
+2024,Azerbaijan Grand Prix,Oscar Piastri,McLaren,2,1,1
+2024,Azerbaijan Grand Prix,Charles Leclerc,Ferrari,1,2,1
+2024,Azerbaijan Grand Prix,George Russell,Mercedes,5,3,1
+2024,Azerbaijan Grand Prix,Lando Norris,McLaren,15,4,0
+2024,Azerbaijan Grand Prix,Max Verstappen,Red Bull,6,5,0
+2024,Azerbaijan Grand Prix,Fernando Alonso,Aston Martin,7,6,0
+2024,Azerbaijan Grand Prix,Alexander Albon,Williams,9,7,0
+2024,Azerbaijan Grand Prix,Franco Colapinto,Williams,8,8,0
+2024,Azerbaijan Grand Prix,Lewis Hamilton,Mercedes,20,9,0
+2024,Azerbaijan Grand Prix,Oliver Bearman,Haas F1 Team,10,10,0
+2024,Azerbaijan Grand Prix,Nico Hülkenberg,Haas F1 Team,12,11,0
+2024,Azerbaijan Grand Prix,Pierre Gasly,Alpine F1 Team,18,12,0
+2024,Azerbaijan Grand Prix,Daniel Ricciardo,RB F1 Team,14,13,0
+2024,Azerbaijan Grand Prix,Guanyu Zhou,Sauber,17,14,0
+2024,Azerbaijan Grand Prix,Esteban Ocon,Alpine F1 Team,20,15,0
+2024,Azerbaijan Grand Prix,Valtteri Bottas,Sauber,16,16,0
+2024,Azerbaijan Grand Prix,Sergio Pérez,Red Bull,4,17,0
+2024,Azerbaijan Grand Prix,Carlos Sainz,Ferrari,3,18,0
+2024,Azerbaijan Grand Prix,Lance Stroll,Aston Martin,13,19,0
+2024,Azerbaijan Grand Prix,Yuki Tsunoda,RB F1 Team,11,20,0
+2024,Singapore Grand Prix,Lando Norris,McLaren,1,1,1
+2024,Singapore Grand Prix,Max Verstappen,Red Bull,2,2,1
+2024,Singapore Grand Prix,Oscar Piastri,McLaren,5,3,1
+2024,Singapore Grand Prix,George Russell,Mercedes,4,4,0
+2024,Singapore Grand Prix,Charles Leclerc,Ferrari,9,5,0
+2024,Singapore Grand Prix,Lewis Hamilton,Mercedes,3,6,0
+2024,Singapore Grand Prix,Carlos Sainz,Ferrari,10,7,0
+2024,Singapore Grand Prix,Fernando Alonso,Aston Martin,7,8,0
+2024,Singapore Grand Prix,Nico Hülkenberg,Haas F1 Team,6,9,0
+2024,Singapore Grand Prix,Sergio Pérez,Red Bull,13,10,0
+2024,Singapore Grand Prix,Franco Colapinto,Williams,12,11,0
+2024,Singapore Grand Prix,Yuki Tsunoda,RB F1 Team,8,12,0
+2024,Singapore Grand Prix,Esteban Ocon,Alpine F1 Team,15,13,0
+2024,Singapore Grand Prix,Lance Stroll,Aston Martin,17,14,0
+2024,Singapore Grand Prix,Guanyu Zhou,Sauber,20,15,0
+2024,Singapore Grand Prix,Valtteri Bottas,Sauber,19,16,0
+2024,Singapore Grand Prix,Pierre Gasly,Alpine F1 Team,18,17,0
+2024,Singapore Grand Prix,Daniel Ricciardo,RB F1 Team,16,18,0
+2024,Singapore Grand Prix,Kevin Magnussen,Haas F1 Team,14,19,0
+2024,Singapore Grand Prix,Alexander Albon,Williams,11,20,0
+2024,United States Grand Prix,Charles Leclerc,Ferrari,4,1,1
+2024,United States Grand Prix,Carlos Sainz,Ferrari,3,2,1
+2024,United States Grand Prix,Max Verstappen,Red Bull,2,3,1
+2024,United States Grand Prix,Lando Norris,McLaren,1,4,0
+2024,United States Grand Prix,Oscar Piastri,McLaren,5,5,0
+2024,United States Grand Prix,George Russell,Mercedes,20,6,0
+2024,United States Grand Prix,Sergio Pérez,Red Bull,9,7,0
+2024,United States Grand Prix,Nico Hülkenberg,Haas F1 Team,11,8,0
+2024,United States Grand Prix,Liam Lawson,RB F1 Team,19,9,0
+2024,United States Grand Prix,Franco Colapinto,Williams,15,10,0
+2024,United States Grand Prix,Kevin Magnussen,Haas F1 Team,8,11,0
+2024,United States Grand Prix,Pierre Gasly,Alpine F1 Team,6,12,0
+2024,United States Grand Prix,Fernando Alonso,Aston Martin,7,13,0
+2024,United States Grand Prix,Yuki Tsunoda,RB F1 Team,10,14,0
+2024,United States Grand Prix,Lance Stroll,Aston Martin,13,15,0
+2024,United States Grand Prix,Alexander Albon,Williams,14,16,0
+2024,United States Grand Prix,Valtteri Bottas,Sauber,16,17,0
+2024,United States Grand Prix,Esteban Ocon,Alpine F1 Team,12,18,0
+2024,United States Grand Prix,Guanyu Zhou,Sauber,18,19,0
+2024,United States Grand Prix,Lewis Hamilton,Mercedes,17,20,0
+2024,Mexico City Grand Prix,Carlos Sainz,Ferrari,1,1,1
+2024,Mexico City Grand Prix,Lando Norris,McLaren,3,2,1
+2024,Mexico City Grand Prix,Charles Leclerc,Ferrari,4,3,1
+2024,Mexico City Grand Prix,Lewis Hamilton,Mercedes,6,4,0
+2024,Mexico City Grand Prix,George Russell,Mercedes,5,5,0
+2024,Mexico City Grand Prix,Max Verstappen,Red Bull,2,6,0
+2024,Mexico City Grand Prix,Kevin Magnussen,Haas F1 Team,7,7,0
+2024,Mexico City Grand Prix,Oscar Piastri,McLaren,17,8,0
+2024,Mexico City Grand Prix,Nico Hülkenberg,Haas F1 Team,10,9,0
+2024,Mexico City Grand Prix,Pierre Gasly,Alpine F1 Team,8,10,0
+2024,Mexico City Grand Prix,Lance Stroll,Aston Martin,14,11,0
+2024,Mexico City Grand Prix,Franco Colapinto,Williams,16,12,0
+2024,Mexico City Grand Prix,Esteban Ocon,Alpine F1 Team,20,13,0
+2024,Mexico City Grand Prix,Valtteri Bottas,Sauber,15,14,0
+2024,Mexico City Grand Prix,Guanyu Zhou,Sauber,19,15,0
+2024,Mexico City Grand Prix,Liam Lawson,RB F1 Team,12,16,0
+2024,Mexico City Grand Prix,Sergio Pérez,Red Bull,18,17,0
+2024,Mexico City Grand Prix,Fernando Alonso,Aston Martin,13,18,0
+2024,Mexico City Grand Prix,Alexander Albon,Williams,9,19,0
+2024,Mexico City Grand Prix,Yuki Tsunoda,RB F1 Team,11,20,0
+2024,São Paulo Grand Prix,Max Verstappen,Red Bull,17,1,1
+2024,São Paulo Grand Prix,Esteban Ocon,Alpine F1 Team,4,2,1
+2024,São Paulo Grand Prix,Pierre Gasly,Alpine F1 Team,13,3,1
+2024,São Paulo Grand Prix,George Russell,Mercedes,2,4,0
+2024,São Paulo Grand Prix,Charles Leclerc,Ferrari,6,5,0
+2024,São Paulo Grand Prix,Lando Norris,McLaren,1,6,0
+2024,São Paulo Grand Prix,Yuki Tsunoda,RB F1 Team,3,7,0
+2024,São Paulo Grand Prix,Oscar Piastri,McLaren,8,8,0
+2024,São Paulo Grand Prix,Liam Lawson,RB F1 Team,5,9,0
+2024,São Paulo Grand Prix,Lewis Hamilton,Mercedes,14,10,0
+2024,São Paulo Grand Prix,Sergio Pérez,Red Bull,12,11,0
+2024,São Paulo Grand Prix,Oliver Bearman,Haas F1 Team,15,12,0
+2024,São Paulo Grand Prix,Valtteri Bottas,Sauber,11,13,0
+2024,São Paulo Grand Prix,Fernando Alonso,Aston Martin,9,14,0
+2024,São Paulo Grand Prix,Guanyu Zhou,Sauber,19,15,0
+2024,São Paulo Grand Prix,Carlos Sainz,Ferrari,20,16,0
+2024,São Paulo Grand Prix,Franco Colapinto,Williams,16,17,0
+2024,São Paulo Grand Prix,Alexander Albon,Williams,7,18,0
+2024,São Paulo Grand Prix,Lance Stroll,Aston Martin,10,19,0
+2024,São Paulo Grand Prix,Nico Hülkenberg,Haas F1 Team,17,20,0
+2024,Las Vegas Grand Prix,George Russell,Mercedes,1,1,1
+2024,Las Vegas Grand Prix,Lewis Hamilton,Mercedes,10,2,1
+2024,Las Vegas Grand Prix,Carlos Sainz,Ferrari,2,3,1
+2024,Las Vegas Grand Prix,Charles Leclerc,Ferrari,4,4,0
+2024,Las Vegas Grand Prix,Max Verstappen,Red Bull,5,5,0
+2024,Las Vegas Grand Prix,Lando Norris,McLaren,6,6,0
+2024,Las Vegas Grand Prix,Oscar Piastri,McLaren,8,7,0
+2024,Las Vegas Grand Prix,Nico Hülkenberg,Haas F1 Team,9,8,0
+2024,Las Vegas Grand Prix,Yuki Tsunoda,RB F1 Team,7,9,0
+2024,Las Vegas Grand Prix,Sergio Pérez,Red Bull,15,10,0
+2024,Las Vegas Grand Prix,Fernando Alonso,Aston Martin,16,11,0
+2024,Las Vegas Grand Prix,Kevin Magnussen,Haas F1 Team,12,12,0
+2024,Las Vegas Grand Prix,Guanyu Zhou,Sauber,13,13,0
+2024,Las Vegas Grand Prix,Franco Colapinto,Williams,20,14,0
+2024,Las Vegas Grand Prix,Lance Stroll,Aston Martin,18,15,0
+2024,Las Vegas Grand Prix,Liam Lawson,RB F1 Team,14,16,0
+2024,Las Vegas Grand Prix,Esteban Ocon,Alpine F1 Team,11,17,0
+2024,Las Vegas Grand Prix,Valtteri Bottas,Sauber,19,18,0
+2024,Las Vegas Grand Prix,Alexander Albon,Williams,17,19,0
+2024,Las Vegas Grand Prix,Pierre Gasly,Alpine F1 Team,3,20,0
+2024,Qatar Grand Prix,Max Verstappen,Red Bull,2,1,1
+2024,Qatar Grand Prix,Charles Leclerc,Ferrari,5,2,1
+2024,Qatar Grand Prix,Oscar Piastri,McLaren,4,3,1
+2024,Qatar Grand Prix,George Russell,Mercedes,1,4,0
+2024,Qatar Grand Prix,Pierre Gasly,Alpine F1 Team,11,5,0
+2024,Qatar Grand Prix,Carlos Sainz,Ferrari,7,6,0
+2024,Qatar Grand Prix,Fernando Alonso,Aston Martin,8,7,0
+2024,Qatar Grand Prix,Guanyu Zhou,Sauber,12,8,0
+2024,Qatar Grand Prix,Kevin Magnussen,Haas F1 Team,10,9,0
+2024,Qatar Grand Prix,Lando Norris,McLaren,3,10,0
+2024,Qatar Grand Prix,Valtteri Bottas,Sauber,13,11,0
+2024,Qatar Grand Prix,Lewis Hamilton,Mercedes,6,12,0
+2024,Qatar Grand Prix,Yuki Tsunoda,RB F1 Team,14,13,0
+2024,Qatar Grand Prix,Liam Lawson,RB F1 Team,17,14,0
+2024,Qatar Grand Prix,Alexander Albon,Williams,16,15,0
+2024,Qatar Grand Prix,Nico Hülkenberg,Haas F1 Team,18,16,0
+2024,Qatar Grand Prix,Sergio Pérez,Red Bull,9,17,0
+2024,Qatar Grand Prix,Lance Stroll,Aston Martin,15,18,0
+2024,Qatar Grand Prix,Franco Colapinto,Williams,19,19,0
+2024,Qatar Grand Prix,Esteban Ocon,Alpine F1 Team,20,20,0
+2024,Abu Dhabi Grand Prix,Lando Norris,McLaren,1,1,1
+2024,Abu Dhabi Grand Prix,Carlos Sainz,Ferrari,3,2,1
+2024,Abu Dhabi Grand Prix,Charles Leclerc,Ferrari,19,3,1
+2024,Abu Dhabi Grand Prix,Lewis Hamilton,Mercedes,16,4,0
+2024,Abu Dhabi Grand Prix,George Russell,Mercedes,6,5,0
+2024,Abu Dhabi Grand Prix,Max Verstappen,Red Bull,4,6,0
+2024,Abu Dhabi Grand Prix,Pierre Gasly,Alpine F1 Team,5,7,0
+2024,Abu Dhabi Grand Prix,Nico Hülkenberg,Haas F1 Team,7,8,0
+2024,Abu Dhabi Grand Prix,Fernando Alonso,Aston Martin,8,9,0
+2024,Abu Dhabi Grand Prix,Oscar Piastri,McLaren,2,10,0
+2024,Abu Dhabi Grand Prix,Alexander Albon,Williams,18,11,0
+2024,Abu Dhabi Grand Prix,Yuki Tsunoda,RB F1 Team,11,12,0
+2024,Abu Dhabi Grand Prix,Guanyu Zhou,Sauber,15,13,0
+2024,Abu Dhabi Grand Prix,Lance Stroll,Aston Martin,13,14,0
+2024,Abu Dhabi Grand Prix,Jack Doohan,Alpine F1 Team,17,15,0
+2024,Abu Dhabi Grand Prix,Kevin Magnussen,Haas F1 Team,14,16,0
+2024,Abu Dhabi Grand Prix,Liam Lawson,RB F1 Team,12,17,0
+2024,Abu Dhabi Grand Prix,Valtteri Bottas,Sauber,9,18,0
+2024,Abu Dhabi Grand Prix,Franco Colapinto,Williams,20,19,0
+2024,Abu Dhabi Grand Prix,Sergio Pérez,Red Bull,10,20,0
